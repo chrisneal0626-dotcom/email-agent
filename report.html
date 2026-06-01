@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Email Agent Report</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f5f5f7;
+      color: #1d1d1f;
+      padding: 2rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .subtitle {
+      color: #6e6e73;
+      font-size: 0.95rem;
+      margin-bottom: 2rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .stat-card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 1.25rem 1.5rem;
+      box-shadow: 0 1px 4px rgba(0,0,0,.08);
+    }
+
+    .stat-card .label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+      color: #6e6e73;
+      margin-bottom: 0.4rem;
+    }
+
+    .stat-card .value {
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .stat-card .sub {
+      font-size: 0.8rem;
+      color: #6e6e73;
+      margin-top: 0.25rem;
+    }
+
+    .keep  { color: #30d158; }
+    .junk  { color: #ff453a; }
+    .unsure { color: #ffd60a; }
+    .total { color: #0a84ff; }
+
+    .charts-row {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+      align-items: start;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 1.5rem;
+      box-shadow: 0 1px 4px rgba(0,0,0,.08);
+    }
+
+    .card h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: #1d1d1f;
+    }
+
+    .donut-wrap {
+      position: relative;
+      max-width: 240px;
+      margin: 0 auto;
+    }
+
+    .bar-chart-wrap {
+      position: relative;
+      height: 260px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+    }
+
+    thead th {
+      text-align: left;
+      padding: 0.5rem 0.75rem;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+      color: #6e6e73;
+      border-bottom: 1px solid #e5e5ea;
+    }
+
+    tbody tr:hover { background: #f5f5f7; }
+
+    tbody td {
+      padding: 0.6rem 0.75rem;
+      border-bottom: 1px solid #f0f0f0;
+      vertical-align: middle;
+    }
+
+    .rank {
+      color: #6e6e73;
+      font-size: 0.8rem;
+      width: 2rem;
+    }
+
+    .email-cell { font-family: ui-monospace, monospace; font-size: 0.8rem; }
+
+    .count-cell { font-weight: 600; text-align: right; width: 4rem; }
+
+    .subject-cell {
+      color: #6e6e73;
+      font-size: 0.8rem;
+      max-width: 280px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .bar {
+      height: 6px;
+      border-radius: 3px;
+      background: #ff453a;
+      display: inline-block;
+      vertical-align: middle;
+    }
+
+    .bar-cell { width: 120px; }
+
+    .legend {
+      display: flex;
+      gap: 1.5rem;
+      justify-content: center;
+      margin-top: 1rem;
+      font-size: 0.82rem;
+    }
+
+    .legend-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+      margin-right: 5px;
+      vertical-align: middle;
+    }
+
+    @media (max-width: 700px) {
+      .charts-row { grid-template-columns: 1fr; }
+      .subject-cell { display: none; }
+      .bar-cell { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<h1>Email Agent Report</h1>
+<p class="subtitle">553 unique senders across 9,309 emails &nbsp;·&nbsp; Generated June 1, 2026</p>
+
+<!-- Stat cards -->
+<div class="grid">
+  <div class="stat-card">
+    <div class="label">Total Senders</div>
+    <div class="value total">553</div>
+    <div class="sub">9,309 emails scanned</div>
+  </div>
+  <div class="stat-card">
+    <div class="label">Keep</div>
+    <div class="value keep">241</div>
+    <div class="sub">1,600 emails · 44% of senders</div>
+  </div>
+  <div class="stat-card">
+    <div class="label">Junk</div>
+    <div class="value junk">306</div>
+    <div class="sub">7,684 emails · 55% of senders</div>
+  </div>
+  <div class="stat-card">
+    <div class="label">Unsure</div>
+    <div class="value unsure">6</div>
+    <div class="sub">25 emails · needs review</div>
+  </div>
+</div>
+
+<!-- Charts row -->
+<div class="charts-row">
+
+  <!-- Donut -->
+  <div class="card">
+    <h2>Sender breakdown</h2>
+    <div class="donut-wrap">
+      <canvas id="donutChart"></canvas>
+    </div>
+    <div class="legend">
+      <span><span class="legend-dot" style="background:#30d158"></span>Keep (241)</span>
+      <span><span class="legend-dot" style="background:#ff453a"></span>Junk (306)</span>
+      <span><span class="legend-dot" style="background:#ffd60a"></span>Unsure (6)</span>
+    </div>
+  </div>
+
+  <!-- Bar chart: email volume by category -->
+  <div class="card">
+    <h2>Email volume by category</h2>
+    <div class="bar-chart-wrap">
+      <canvas id="barChart"></canvas>
+    </div>
+  </div>
+
+</div>
+
+<!-- Top 20 Junk table -->
+<div class="card">
+  <h2>Top 20 junk senders by email count</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Sender</th>
+        <th style="text-align:right">Emails</th>
+        <th>Volume</th>
+        <th>Sample subject</th>
+      </tr>
+    </thead>
+    <tbody id="junk-table"></tbody>
+  </table>
+</div>
+
+<script>
+const TOP20 = [
+  ["no_reply@e.natchezss.com", 698, "Hot Deals on Bulk Ammo 🔥"],
+  ["kohls@s.kohls.com", 678, "STARTS TODAY: Low, low prices & up to 85% off clearance 🙌"],
+  ["store-news@amazon.com", 522, "We found Cutting boards you might like"],
+  ["petsmart@mail.petsmart.com", 421, "Don't forget about your bonus gift from Shutterfly 🎁"],
+  ["walgreens@eml.walgreens.com", 317, "🔥 Soda Sale Alert!"],
+  ["info@e.equifax.com", 312, "Get peace of mind for just $1 for 30 days"],
+  ["friendupdates@facebookmail.com", 225, "Brandon Wand 😊 just updated his status"],
+  ["email@deals.priceline.com", 220, "Hotel deals tailored to you (yes, really)"],
+  ["daily@daily.pray.com", 190, "Your Daily Prayer 🙏 Proverbs 22:6"],
+  ["communications@resnexus.com", 172, "Need Last Minute Plans? No Worries!"],
+  ["reachus@news.gohunt.com", 156, "Last Chance: Up to 60% Off Hunting Gear"],
+  ["noreply@email.sonicdrivein.com", 132, "Cheesy deal drop: $1.49 Mozz Sticks 🤤"],
+  ["no-reply@sg.newsletter.agoda-emails.com", 123, "Chris, top price drops in Tokyo, selected for you!"],
+  ["support@e.usa.experian.com", 121, "Christopher, transferring your $3,458 balance could bring you savings!"],
+  ["hello@grillrescue.com", 121, "Made for Better Grill Days"],
+  ["no-reply@email.alltrails.com", 106, "Give back for National Trails Day®"],
+  ["support@americantall.com", 106, "Up to 40% Off: Long Weekend Style"],
+  ["nightly@nightly.pray.com", 87, "Your Nightly Prayer 🌙 Psalm 40:1"],
+  ["support@marketing.onxmaps.com", 80, "Wise Words, Big Footsteps"],
+  ["hello@updates.transunion.com", 71, "Time to check your credit report, Christopher"],
+];
+
+const maxCount = TOP20[0][1];
+
+const tbody = document.getElementById("junk-table");
+TOP20.forEach(([email, count, subject], i) => {
+  const pct = Math.round((count / maxCount) * 100);
+  const tr = document.createElement("tr");
+  tr.innerHTML = `
+    <td class="rank">${i + 1}</td>
+    <td class="email-cell">${email}</td>
+    <td class="count-cell">${count.toLocaleString()}</td>
+    <td class="bar-cell"><span class="bar" style="width:${pct}%"></span></td>
+    <td class="subject-cell" title="${subject}">${subject}</td>
+  `;
+  tbody.appendChild(tr);
+});
+
+// Donut chart
+new Chart(document.getElementById("donutChart"), {
+  type: "doughnut",
+  data: {
+    labels: ["Keep", "Junk", "Unsure"],
+    datasets: [{
+      data: [241, 306, 6],
+      backgroundColor: ["#30d158", "#ff453a", "#ffd60a"],
+      borderWidth: 0,
+      hoverOffset: 6,
+    }]
+  },
+  options: {
+    cutout: "68%",
+    plugins: { legend: { display: false }, tooltip: { callbacks: {
+      label: ctx => ` ${ctx.label}: ${ctx.parsed} senders`
+    }}},
+  }
+});
+
+// Bar chart: email volume
+new Chart(document.getElementById("barChart"), {
+  type: "bar",
+  data: {
+    labels: ["Keep", "Junk", "Unsure"],
+    datasets: [{
+      label: "Emails",
+      data: [1600, 7684, 25],
+      backgroundColor: ["#30d158", "#ff453a", "#ffd60a"],
+      borderRadius: 6,
+      borderSkipped: false,
+    }]
+  },
+  options: {
+    responsive: true,
+    maintainAspectRatio: false,
+    plugins: { legend: { display: false }, tooltip: { callbacks: {
+      label: ctx => ` ${ctx.parsed.y.toLocaleString()} emails`
+    }}},
+    scales: {
+      y: {
+        beginAtZero: true,
+        grid: { color: "#f0f0f0" },
+        ticks: { callback: v => v.toLocaleString() },
+      },
+      x: { grid: { display: false } },
+    }
+  }
+});
+</script>
+</body>
+</html>

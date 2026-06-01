@@ -1,0 +1,5070 @@
+[
+  {
+    "email": "no-reply@primevideo.com",
+    "count": 173,
+    "sample_subjects": [
+      "Your PBS KIDS Subscription Has Ended",
+      "Your discovery+ Ad-Free Subscription Cancellation",
+      "Changes to your PBS KIDS subscription"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "auto-confirm@amazon.com",
+    "count": 111,
+    "sample_subjects": [
+      "Ordered: \"KardiaMobile 6L Max EKG...\"",
+      "Ordered: \"Seagate Portable 4TB...\"",
+      "Ordered: \"Hario V60 Paper Coffee...\""
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "shipment-tracking@amazon.com",
+    "count": 108,
+    "sample_subjects": [
+      "Shipped: \"Wise Owl Outfitters Camping...\" and \u20661\u2069 more item",
+      "Shipped: \"NICECRAFT Golf Shoes Spike...\"",
+      "Shipped: \"LOEHINLE Semi Flush Mount...\""
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@sonicdrivein.com",
+    "count": 100,
+    "sample_subjects": [
+      "Order Confirmation",
+      "Order Confirmation",
+      "We'd love your feedback!"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "chrisneal0626@gmail.com",
+    "count": 92,
+    "sample_subjects": [
+      "Fwd: Your Flight Receipt - MICHAEL NELSON 02JUN26",
+      "Fwd: Parking Receipt - 03/31/2026",
+      "Re: elk"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "venmo@venmo.com",
+    "count": 70,
+    "sample_subjects": [
+      "Your Venmo Standard transfer has been initiated",
+      "You paid Kacheina Reddell $1.25",
+      "Your April 2026 transaction history"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "messages@facebookmail.com",
+    "count": 54,
+    "sample_subjects": [
+      "Summer Nelson sent you a message",
+      "Michelle Neal sent you a message",
+      "Michelle Neal sent you a message"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@aspiraconnect.com",
+    "count": 30,
+    "sample_subjects": [
+      "Your Texas State Parks Pass is Expiring Soon!",
+      "Confirmation Letter Email",
+      "Confirmation Letter Email"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@invoicecloud.net",
+    "count": 28,
+    "sample_subjects": [
+      "United Cooperative Services Invoice# 31514001174435 Payment Confirmation",
+      "Your Utility Bill of $144.99 is Due by 5/16/2026",
+      "United Cooperative Services Invoice# 31514001173046 Payment Confirmation"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@info.email.aa.com",
+    "count": 27,
+    "sample_subjects": [
+      "ELIJAH NEAL Boarding Pass - AA6445",
+      "GABRIEL NEAL Boarding Pass - AA6445",
+      "GABRIEL NEAL Boarding Pass - AA6445"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no.reply.alerts@chase.com",
+    "count": 26,
+    "sample_subjects": [
+      "Your credit card statement is available",
+      "Your credit card payment is scheduled",
+      "Your credit card payment is scheduled"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@accounts.google.com",
+    "count": 25,
+    "sample_subjects": [
+      "Security alert",
+      "Security alert",
+      "Help strengthen the security of your Google Account"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "order-update@amazon.com",
+    "count": 25,
+    "sample_subjects": [
+      "Delivered: \"Wise Owl Outfitters Camping...\" and \u20661\u2069 more item",
+      "Delivered: \"NICECRAFT Golf Shoes Spike...\"",
+      "Delivered: \"EPAuto GP881 (28113-2P100)...\" and 1 more item"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "confirmation@e-confirmation.dominos.com",
+    "count": 21,
+    "sample_subjects": [
+      "Your Domino's Order",
+      "Your Domino's Order",
+      "Your Domino's Order"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@dropbox.com",
+    "count": 21,
+    "sample_subjects": [
+      "\ud83d\udcc1 RE: Your Dropbox is full",
+      "Laura Lewis shared \"Bigs Camp 2024\" with you",
+      "\u26a0 Immediate action advised: your Dropbox account is over capacity"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no_reply@email.apple.com",
+    "count": 20,
+    "sample_subjects": [
+      "Your receipt from Apple.",
+      "Your receipt from Apple.",
+      "Your receipt from Apple."
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "donotreply@notifications.t-mobile.com",
+    "count": 15,
+    "sample_subjects": [
+      "Your AutoPay payment method has successfully changed",
+      "SUCCESS: Your SIM has been changed",
+      "Your Face ID is all set up"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@email.apple.com",
+    "count": 14,
+    "sample_subjects": [
+      "Your Apple Account was used to sign in to iCloud on a\u00a0MacBook\u00a0Air\u00a0(13-inch,\u00a0M5).",
+      "Your Apple ID was used to sign in to iCloud on an\u00a0iPhone\u00a014.",
+      "Find My has been disabled on Chris\u2019s iPhone."
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@ucs.net",
+    "count": 14,
+    "sample_subjects": [
+      "UCS Internet Scheduled Maintenance",
+      "UCS Internet Maintenance Notification",
+      "UCS Internet Maintenance Notification"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "info@account.netflix.com",
+    "count": 13,
+    "sample_subjects": [
+      "Updates to our Terms of Use & Privacy Statement",
+      "A new device is using your account",
+      "Netflix: Your sign-in code"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "automated@airbnb.com",
+    "count": 12,
+    "sample_subjects": [
+      "Thanks for being a great guest!",
+      "Final reminder: Write a review for Grand Welcome",
+      "Welcome to Branson, Chris!"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply-employee-travel@aa.com",
+    "count": 12,
+    "sample_subjects": [
+      "American Airlines Boarding Pass(es)",
+      "American Airlines Boarding Pass(es)",
+      "American Airlines Boarding Pass(es)"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply_statements@ffin.com",
+    "count": 12,
+    "sample_subjects": [
+      "Your eStatement is now available from First Financial Bank via Online Banking",
+      "Your eStatement is now available from First Financial Bank via Online Banking",
+      "Your eStatement is now available from First Financial Bank via Online Banking"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "info@apge.com",
+    "count": 12,
+    "sample_subjects": [
+      "Christopher Neal, Here is Your March Energy Usage Report from APG&E",
+      "Christopher Neal, Here is Your January Energy Usage Report from APG&E",
+      "Christopher Neal, Here is Your December Energy Usage Report from APG&E"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "roni@browndaviscpa.com",
+    "count": 12,
+    "sample_subjects": [
+      "Re: 2025 tax refund amt",
+      "2025 tax refund amt",
+      "Re: 2025 tax return questions"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@alertsp.chase.com",
+    "count": 12,
+    "sample_subjects": [
+      "Thank you for scheduling your credit card payment",
+      "Your statement is ready for credit card ending in (...3315)",
+      "Thank you for scheduling your credit card payment"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "account-update@amazon.com",
+    "count": 11,
+    "sample_subjects": [
+      "amazon.com: Sign-in",
+      "You have set up a passkey for Amazon",
+      "Revision to Your Amazon.com Account"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@amazon.com",
+    "count": 11,
+    "sample_subjects": [
+      "Did your recent Amazon order meet your expectations? Review it on Amazon",
+      "Did your recent Amazon order meet your expectations? Review it on Amazon",
+      "[Important Update] Amazon Appstore Coins Refund Process"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "donotreply@appfolio.com",
+    "count": 11,
+    "sample_subjects": [
+      "July 2024 Owner Statement",
+      "June 2024 Owner Statement",
+      "June 2023 Owner Statement"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "sloanfamx4@gmail.com",
+    "count": 10,
+    "sample_subjects": [
+      "Re: Missions Banquet - Video Loop",
+      "Fwd: Adera Foundation",
+      "Re: Missions Brochure"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@sensicomfort.com",
+    "count": 9,
+    "sample_subjects": [
+      "Sensi Thermostat Alert Detected",
+      "Sensi Thermostat Alert Detected",
+      "Sensi Thermostat Alert Detected"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "customer@apge.com",
+    "count": 9,
+    "sample_subjects": [
+      "Your APG&E Payment Has Not Yet Arrived",
+      "Your APG&E Payment Has Not Yet Arrived",
+      "APG&E MyAccount: Thanks for Paying"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "return@amazon.com",
+    "count": 8,
+    "sample_subjects": [
+      "Your return of NovelBee Limb Risers Kit fit for...",
+      "Your refund for Elite Gourmet EKT3001 1L Digital....",
+      "Your return drop off confirmation for Elite Gourmet EKT3001 1L Digital...."
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply-affordablepower@mailenergybill.com",
+    "count": 8,
+    "sample_subjects": [
+      "Invoice for Neal, Christopher - .  Invoice Date = 03-12-2025",
+      "Invoice for Neal, Christopher - .  Invoice Date = 02-11-2025",
+      "Invoice for Neal, Christopher - .  Invoice Date = 01-10-2025"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "expedia@eg.expedia.com",
+    "count": 8,
+    "sample_subjects": [
+      "Stay protection is available until Feb 11",
+      "Expedia travel confirmation - Thu, Jul 3 - (Itinerary # 73019964268409)",
+      "Your booking at Best Western Route 66 Rail Haven still qualifies for free cancellation"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@catapulthealth.com",
+    "count": 8,
+    "sample_subjects": [
+      "Please rate your Catapult checkup experience!",
+      "It's time for your VirtualCheckup\u00ae!",
+      "Your VirtualCheckup\u00ae appointment is in 1 hour at 7:00 am CDT"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "fw@legacy-photolab.com",
+    "count": 8,
+    "sample_subjects": [
+      "Order #28328 confirmed",
+      "A shipment from order #24953 has been delivered",
+      "Order #22171 confirmed"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "info@fooda.com",
+    "count": 8,
+    "sample_subjects": [
+      "Fooda Popup Running Late",
+      "Order #014CN ready for pick up at 12:00pm",
+      "Check Out Today's Delicious Restaurant Partner!"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "donotreply@studentaid.gov",
+    "count": 7,
+    "sample_subjects": [
+      "Your consent to request IRS information is confirmed",
+      "Help Elijah With Their FAFSA Form",
+      "FAFSA Parent Section Complete"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "ancestry@email.ancestry.com",
+    "count": 6,
+    "sample_subjects": [
+      "Part 4 of 6: Expand your tree",
+      "How we get amazing results out of your DNA",
+      "We\u2019ve received your AncestryDNA sample"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "hello@alerts.transunion.com",
+    "count": 6,
+    "sample_subjects": [
+      "Credit Monitoring Alert \ud83d\udd14",
+      "Your credit score changed...",
+      "Credit Monitoring Alert Reminder"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@ntta.org",
+    "count": 6,
+    "sample_subjects": [
+      "Parking Receipt",
+      "Parking Receipt",
+      "Parking Receipt"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@freedommortgagewebservices.com",
+    "count": 6,
+    "sample_subjects": [
+      "One Time Payment Request",
+      "One Time Payment Request",
+      "One Time Payment Request"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "express@airbnb.com",
+    "count": 6,
+    "sample_subjects": [
+      "RE: Reservation for Legacy View at Pointe - Branson, Apr 21\u2009\u2013\u200924",
+      "RE: Reservation for Legacy View at Pointe - Branson, Apr 21\u2009\u2013\u200924",
+      "Your receipt from Airbnb"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@studentaid.gov",
+    "count": 6,
+    "sample_subjects": [
+      "Check your 26-27 FAFSA form off your to-do list!",
+      "Have you completed your 2025\u201326 FAFSA form?",
+      "Christopher, Take Action! Renew Your FAFSA Form Today!"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "donotreply@your-account.t-mobile.com",
+    "count": 6,
+    "sample_subjects": [
+      "Christopher, your second bill explained",
+      "Committed to the greater good",
+      "Get your T-Mobile ID"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "reserveamerica@reserveamerica.com",
+    "count": 6,
+    "sample_subjects": [
+      "Confirm Your Reservation Details at: Meridian State Park",
+      "Your Reservation Confirmation",
+      "Your Reservation Confirmation"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "automated@xola.com",
+    "count": 6,
+    "sample_subjects": [
+      "Booking Canceled: Once Upon A Time (L) on May 16, 2021",
+      "Booking Canceled:  Once Upon a Time (R) on May 16, 2021",
+      "Red Door Escape Room (Southlake) has issued you a store credit"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "ihgonerewards@tx.ihg.com",
+    "count": 5,
+    "sample_subjects": [
+      "Your Welcome Amenity points are available",
+      "Your Welcome Amenity points are available",
+      "Your Welcome Amenity points are available"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "receipt@ziosk.com",
+    "count": 5,
+    "sample_subjects": [
+      "Your Receipt",
+      "Your Receipt",
+      "Your Receipt"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "donotreply@noti.fadv.com",
+    "count": 5,
+    "sample_subjects": [
+      "Your Background Screening Report Is Ready!",
+      "Christopher, thank you for completing the applicant information process for your background screening report for Stephenville First Assembly!",
+      "Reminder: Information Required for Stephenville First Assembly Background Check"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "bookings@dfwairport.com",
+    "count": 5,
+    "sample_subjects": [
+      "Thank You",
+      "Pre-Exit Reminder",
+      "Need a little reminder?"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@h6.hilton.com",
+    "count": 5,
+    "sample_subjects": [
+      "Your Jan-09-2025 Confirmation #93952422",
+      "Check in now and request Digital Key for your stay",
+      "Your Jan-02-2025 Confirmation #3160521530"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "michelleneal0626@gmail.com",
+    "count": 5,
+    "sample_subjects": [
+      "(Rev.4-13/8)",
+      "July schedule",
+      "Tobias - Sept"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "cornerstonesvillemissions@gmail.com",
+    "count": 5,
+    "sample_subjects": [
+      "2024 EOY Funds Disbursement",
+      "Fwd: Meeting",
+      "Missions Banquet - Video Loop"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "holidayinnexpress@tx.ihg.com",
+    "count": 5,
+    "sample_subjects": [
+      "Your Reservation Confirmation # 60543586 at Holiday Inn Express Hotels & Resorts.",
+      "Your Reservation Cancellation # 33748828 at Holiday Inn Express Hotels & Resorts.",
+      "Your Reservation Cancellation # 55626027 at Holiday Inn Express Hotels & Resorts."
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "support@s.usa.experian.com",
+    "count": 4,
+    "sample_subjects": [
+      "Your FICO\u00ae Score went up. Nice work!",
+      "Your monthly account statement is here, Christopher",
+      "Your FICO\u00ae Score went up. Nice work!"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "account-security-noreply@accountprotection.microsoft.com",
+    "count": 4,
+    "sample_subjects": [
+      "New app(s) connected to your Microsoft account",
+      "Your single-use code",
+      "Microsoft account security code"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@message.delta.org",
+    "count": 4,
+    "sample_subjects": [
+      "Your dental statement is ready!",
+      "Your dental statement is ready!",
+      "Your dental statement is ready!"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "hotwirecustomercare@e.hotwire.com",
+    "count": 4,
+    "sample_subjects": [
+      "Chris, your car cancellation request is complete",
+      "Chris, your car cancellation request is complete",
+      "Chris, your car cancellation request is complete"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@google.com",
+    "count": 4,
+    "sample_subjects": [
+      "\u2705 Chris, finish setting up your Apple iPhone device with the latest Google apps",
+      "\u2705 Chris, finish setting up your Apple iPhone device with the latest Google apps",
+      "\u2705 Chris, finish setting up your Apple iPhone device with the latest Google apps"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "hotwirebookingconfirmation@e.hotwire.com",
+    "count": 4,
+    "sample_subjects": [
+      "Your car reservation in Anchorage on May 2, 2025 is confirmed",
+      "Your car reservation in Anchorage on May 2, 2025 is confirmed",
+      "Your stay in Branson on 02/15 is confirmed"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "scott6mb@gmail.com",
+    "count": 4,
+    "sample_subjects": [
+      "Fwd: Grapevine Hunting Deer Draw",
+      "Updated invitation: Elk trip @ Fri Sep 6 3pm - Sun Sep 15, 2024 4pm (CDT) (chrisneal0626@gmail.com)",
+      "Invitation: Elk trip @ Fri Sep 6 3pm - Sun Sep 15, 2024 4pm (CDT) (chrisneal0626@gmail.com)"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "garminservices@billing.garmin.com",
+    "count": 4,
+    "sample_subjects": [
+      "Garmin Invoice",
+      "Garmin Invoice",
+      "Garmin Invoice"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "info@myreservation.bestwestern.com",
+    "count": 4,
+    "sample_subjects": [
+      "Your recent stay at Best Western Regency Inn & Suites",
+      "Your next stay in Gonzales on Friday, January, 10, 2025",
+      "Your recent stay at Best Western Plus DFW Airport Suites"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply-travel-planner@aa.com",
+    "count": 4,
+    "sample_subjects": [
+      "DFW - SGF  10/18/2024",
+      "AUS - DFW  10/18/2024",
+      "DFW - SGF  08/08/2024"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "reply@s.email-fordpassrewards.com",
+    "count": 4,
+    "sample_subjects": [
+      "Chris, staying on top of your account is easy.",
+      "Chris, here's your current FordPass Rewards statement",
+      "Chris, here's your current FordPass Rewards statement"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@directvote.net",
+    "count": 4,
+    "sample_subjects": [
+      "Reminder - LOG IN: United Cooperative Services 2024 Board of Director Election. Cast Your Vote Now!",
+      "Reminder - LOG IN: United Cooperative Services 2024 Board of Director Election. Cast Your Vote Now!",
+      "Reminder - LOG IN: United Cooperative Services 2024 Board of Director Election. Cast Your Vote Now!"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "jshell@bmy-cpa.com",
+    "count": 4,
+    "sample_subjects": [
+      "RE: Missions Banquet - Video Loop",
+      "RE: Missions Info",
+      "RE: Missions Info"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "marketplace@tarleton.edu",
+    "count": 4,
+    "sample_subjects": [
+      "Order Confirmation (#241475)",
+      "Order Confirmation (#236639)",
+      "Order Confirmation (#236080)"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "kimpton@mc.ihg.com",
+    "count": 4,
+    "sample_subjects": [
+      "Thank You for Your Stay at Kimpton Harper Hotel",
+      "Thank You for Your Stay at Kimpton Harper Hotel",
+      "Details for Your Upcoming Stay at Kimpton Hotels & Restaurants, Confirmation # 28405265"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@wixclubs.com",
+    "count": 4,
+    "sample_subjects": [
+      "Shawn Hayes invited you to join Northern Axolotls",
+      "Shawn Hayes invited you to join Northern Axolotls",
+      "Shawn Hayes invited you to join Northern Axolotls"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "automation@instascreen.net",
+    "count": 4,
+    "sample_subjects": [
+      "NTD Next Gen Background Questionnaire Confirmation",
+      "NTD Next Gen Background Questionnaire Reminder",
+      "NTD Next Gen Background Questionnaire Reminder"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@h4.hilton.com",
+    "count": 4,
+    "sample_subjects": [
+      "Your Feb-25-2023 Cancellation #1778050589",
+      "Your Hilton Honors account Password has been updated",
+      "Your Feb-25-2023 Confirmation #3343210558"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "usmail@expediamail.com",
+    "count": 4,
+    "sample_subjects": [
+      "You're on our list of valued travelers for a quick survey",
+      "Get ready for San Angelo: Here\u2019s details about your upcoming trip",
+      "Please rate your booking experience"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "scott@sententai.com",
+    "count": 3,
+    "sample_subjects": [
+      "Invitation: Claude @ Thu May 21, 2026 5pm - 6pm (CDT) (chrisneal0626@gmail.com)",
+      "Invitation: Copy and design - praevius @ Fri May 15, 2026 4pm - 5pm (CDT) (chrisneal0626@gmail.com)",
+      "elk"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "scott@praeviusoutdoors.com",
+    "count": 3,
+    "sample_subjects": [
+      "Re: Praevius/Lead the Wild \u2014 TX Events Tracker weekly refresh (2026-05-18)",
+      "Praevius/Lead the Wild \u2014 TX Events Tracker weekly refresh (2026-05-18)",
+      "\u2705 Praevius TX Events Tracker \u2014 Weekly Refresh Complete (May 18, 2026)"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "mrs.rickcampbell@gmail.com",
+    "count": 3,
+    "sample_subjects": [
+      "Re: Attempt to Invite to Teams Group",
+      "Attempt to Invite to Teams Group",
+      "Re: Lesson Plans"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@equifax.com",
+    "count": 3,
+    "sample_subjects": [
+      "New Equifax Credit Report and Score Available",
+      "New Equifax Credit Report and Score Available",
+      "Change to Your Equifax Credit Report"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "dittfurth@gmail.com",
+    "count": 3,
+    "sample_subjects": [
+      "Re: Report for Easter Sunday",
+      "Fwd: Mission partners",
+      "Ford Order of Service Dec 27th 1 PM"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "nttaonline@tpcdm.com",
+    "count": 3,
+    "sample_subjects": [
+      "REMINDER: Your recent online experience",
+      "REMINDER: Your recent online experience",
+      "Your recent online experience"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@prepare-enrich.com",
+    "count": 3,
+    "sample_subjects": [
+      "Report is Ready!",
+      "Report is Ready!",
+      "Report is Ready!"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "dse@docusign.net",
+    "count": 3,
+    "sample_subjects": [
+      "Completed: Complete with Docusign: Chris & Michelle Neal 2025 efile auth.pdf",
+      "Complete with Docusign: Chris & Michelle Neal 2025 efile auth.pdf",
+      "Complete with DocuSign: Chris & Michelle Neal 2022 efile auth.pdf"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@identillect.com",
+    "count": 3,
+    "sample_subjects": [
+      "Veronica Davis has sent you a Secure Email with subject \"pdf of tax return\"",
+      "Veronica Davis has sent you a Secure Email with subject \"2025 tax organizer\"",
+      "Veronica Davis has sent you a Secure Email with subject \"2023 return - check dependents SSN\""
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@marriott.com",
+    "count": 3,
+    "sample_subjects": [
+      "Your Friday, Feb 27, 2026 - Saturday, Feb 28, 2026 Stay at CY Midlothian Conference Center",
+      "Your Friday, Feb 27, 2026 - Saturday, Feb 28, 2026 Stay at CY Midlothian Conference Center",
+      "Your Friday, Jun 21, 2024 - Saturday, Jun 22, 2024 Stay at SpringHill Suites Marriott of Ardmore Oklahoma"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "reserv@cs.bestwestern.com",
+    "count": 3,
+    "sample_subjects": [
+      "Reservation Confirmation",
+      "Reservation Confirmation",
+      "Reservation Confirmation"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@harborfreight.com",
+    "count": 3,
+    "sample_subjects": [
+      "Your receipt from Harbor Freight | STEPHENVILLE  TX #03104",
+      "Your receipt from Harbor Freight | STEPHENVILLE  TX #03104",
+      "Your receipt from Harbor Freight | STEPHENVILLE  TX #03104"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "bcmrandrews@gmail.com",
+    "count": 3,
+    "sample_subjects": [
+      "What do you think?",
+      "Fwd: unknown",
+      "Upcoming Team Robotic Meetings"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@alerts.aa.com",
+    "count": 3,
+    "sample_subjects": [
+      "Winter weather could affect your travel at DFW Airport tomorrow (Jan. 9)",
+      "Winter weather may affect your travel plans (January 9)",
+      "Winter weather may affect your travel plans (January 8-12, 2025)"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "american_airlines_guest_travel@aa.com",
+    "count": 3,
+    "sample_subjects": [
+      "American Airlines Boarding Pass(es)",
+      "American Airlines Boarding Pass(es)",
+      "American Airlines Boarding Pass(es)"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@wmata.com",
+    "count": 3,
+    "sample_subjects": [
+      "Thanks For Your SmarTrip\u00ae Order",
+      "A new card has been added to your SmarTrip\u00aeonline account",
+      "SmarTrip\u00ae card web account - Account activation"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "drive-shares-dm-noreply@google.com",
+    "count": 3,
+    "sample_subjects": [
+      "Item shared with you: \"UnknownChallengesSenior2024.pdf\"",
+      "Document shared with you: \"Graduation 2023\"",
+      "Document shared with you: \"Senior Thesis\""
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "kimberly.bartelheim@travelok.com",
+    "count": 3,
+    "sample_subjects": [
+      "Re: [EXTERNAL] Re: Deep Ford Camp ground reservation",
+      "Re: [EXTERNAL] Re: Deep Ford Camp ground reservation",
+      "Deep Ford Camp ground reservation"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@agoda.com",
+    "count": 3,
+    "sample_subjects": [
+      "Cancellation Fee Waiver - Request 750210334",
+      "[Action Required] Confirm to cancel your booking",
+      "Confirmation for Booking ID # 584028506 Check-in Monday, 03 July 2023"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@google.com",
+    "count": 3,
+    "sample_subjects": [
+      "Email verification code: 109563",
+      "Email verification code: 109563",
+      "Email verification code: 887005"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "hotelindigo@tx.ihg.com",
+    "count": 3,
+    "sample_subjects": [
+      "Your Reservation Confirmation # 88336098 at Hotel Indigo.",
+      "Your Reservation Cancellation # 33420254 at Hotel Indigo.",
+      "Your Reservation Confirmation # 46579745 at Hotel Indigo."
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "billing@team.nxlink.com",
+    "count": 3,
+    "sample_subjects": [
+      "Nextlink Internet Statement",
+      "Nextlink Internet Statement",
+      "Nextlink Internet Statement"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "notification@agodabiz.com",
+    "count": 3,
+    "sample_subjects": [
+      "You have a message from Blue Swallow Motel",
+      "You have a message from Blue Swallow Motel",
+      "You have a message from Blue Swallow Motel"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no.reply@wgihuntsmart.com",
+    "count": 3,
+    "sample_subjects": [
+      "Reset Your Password",
+      "Welcome to HuntSmart",
+      "Email Address Confirmation Request"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "cornerstone.sville@gmail.com",
+    "count": 2,
+    "sample_subjects": [
+      "Fwd: Reservation Confirmation #80130510 for Fairfield by Marriott Inn & Suites Dallas Cedar Hill",
+      "Fwd: FW: Coffee with the Tuttles"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "digital-no-reply@amazon.com",
+    "count": 2,
+    "sample_subjects": [
+      "Amazon.com order of The Silence of the Lambs.",
+      "Amazon.com order of D01-5645561-7808218."
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "monicarandrews@yahoo.com",
+    "count": 2,
+    "sample_subjects": [
+      "Krueger-Sommerfeld Reunion",
+      "Krueger-Sommerfeld Reunion Invitation"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@notifications.innroad.com",
+    "count": 2,
+    "sample_subjects": [
+      "Reservation #: 31906314",
+      "Reservation #: 31906314"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "messages@fareharbor.com",
+    "count": 2,
+    "sample_subjects": [
+      "Confirmation: Homer to Anchorage Route on Tuesday, June 9, 2026 at 8:00 am - 1:00 pm",
+      "Confirmation: Anchorage to Homer Route on Wednesday, June 3, 2026 at 10:00 am - 3:00 pm"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "avidhotels@mc.ihg.com",
+    "count": 2,
+    "sample_subjects": [
+      "Thank you for staying at avid hotels Tulsa Hills",
+      "Details for Your Upcoming Stay at avid, Confirmation # 23835456"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@brushfire.com",
+    "count": 2,
+    "sample_subjects": [
+      "Signature Required for 2026 Kids Camp",
+      "Signature Required for 2025 Kids Camp"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "serviceteam@midasstephenvilletx.us",
+    "count": 2,
+    "sample_subjects": [
+      "Thanks for Your Visit!",
+      "Message from Midas - Stephenville, TX: Your inspection result"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "membership@reserveamerica.com",
+    "count": 2,
+    "sample_subjects": [
+      "Your Account with Colorado Parks and Wildlife IPAWS has been Updated",
+      "Your Account with New Mexico Web Has been Updated"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "pastorjrhall@gmail.com",
+    "count": 2,
+    "sample_subjects": [
+      "Report for Easter Sunday",
+      "Hdmi Matrix Controller"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@mail.app.supabase.io",
+    "count": 2,
+    "sample_subjects": [
+      "Reset Your Password",
+      "Reset Your Password"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "garmin@registration.garmin.com",
+    "count": 2,
+    "sample_subjects": [
+      "Thanks for Registering Your f\u0113nix\u00ae 7X Sapphire Solar",
+      "Thank You for Registering Your inReach Mini 2"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "ed@stephenville.com",
+    "count": 2,
+    "sample_subjects": [
+      "Plans",
+      "Fwd: Daily Devotion: \u201cProve It\u201d"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "deltaairlines@t.delta.com",
+    "count": 2,
+    "sample_subjects": [
+      "Your Flight Receipt - CHRISTOPHER BRIAN NEAL 02JUN26",
+      "Your Flight Receipt - MICHAEL NELSON 02JUN26"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply-mfa1@aa.com",
+    "count": 2,
+    "sample_subjects": [
+      "American Airlines: Confirm your AAdvantage account login authentication request",
+      "American Airlines: Confirm your AAdvantage account login authentication request"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "ebay@info.ebay.com",
+    "count": 2,
+    "sample_subjects": [
+      "Chris, keep your account safe with a passkey",
+      "Updates to eBay\u2019s User Agreement"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "reservations@webreserv.com",
+    "count": 2,
+    "sample_subjects": [
+      "Your Reservation at The Blue Swallow Motel is Confirmed!",
+      "Pending Reservation at The Blue Swallow Motel"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no_reply@cs.bestwestern.com",
+    "count": 2,
+    "sample_subjects": [
+      "Best Western Rewards Password Reset",
+      "Best Western Rewards Password Reset"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "christopher.neal@txdot.gov",
+    "count": 2,
+    "sample_subjects": [
+      "Fw: Online Check-In is Now Available for Your Stay at Grand Hyatt Washington",
+      "FW: Purchased NEAL/CHRISTOPHER BRIAN 01-02-2025 Washington Reagan National DC"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "payments-messages@amazon.com",
+    "count": 2,
+    "sample_subjects": [
+      "Refund on order 111-7320142-5321803",
+      "Refund on order 113-1897123-7240218"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "aantonio@foleyiplaw.com",
+    "count": 2,
+    "sample_subjects": [
+      "Re: Discuss Arrow Plan",
+      "Re: Discuss Arrow Plan"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@solvhealth.com",
+    "count": 2,
+    "sample_subjects": [
+      "Your visit details from Integrity Urgent Care on November 18",
+      "Your visit details from Affordacare Urgent Care on March 20"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "scott@olliteathletics.com",
+    "count": 2,
+    "sample_subjects": [
+      "Fw: Discuss Arrow Plan",
+      "Fwd: archery"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "garminservicesbilling@garmin.com",
+    "count": 2,
+    "sample_subjects": [
+      "inReach\u00ae Subscription Confirmation",
+      "Plan Change Scheduled for Your Freedom Expedition Plan"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "security@facebookmail.com",
+    "count": 2,
+    "sample_subjects": [
+      "79066977 is your Facebook account recovery code",
+      "Did you just change your password?"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@mail.aspiraconnect.com",
+    "count": 2,
+    "sample_subjects": [
+      "Receipt#: 3358011672 - Colorado Parks and Wildlife (CPW)",
+      "Receipt#: 2688286448 - Colorado Parks and Wildlife (CPW)"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "mgraham@tarleton.edu",
+    "count": 2,
+    "sample_subjects": [
+      "Tarleton Campus Rec Membership-Gabriel Neal",
+      "Tarleton Campus Rec Membership-Chris Neal"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "kimpton@tx.ihg.com",
+    "count": 2,
+    "sample_subjects": [
+      "Your Reservation Confirmation # 28405265 at Kimpton Hotels & Restaurants.",
+      "Your Reservation Confirmation # 49836383 at Kimpton Hotels & Restaurants."
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "communications@recreation.gov",
+    "count": 2,
+    "sample_subjects": [
+      "Order Receipt",
+      "Pass Confirmation: 7-Day Entry Pass - Guadalupe Mountains National Park"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "store@filmphotographyproject.com",
+    "count": 2,
+    "sample_subjects": [
+      "A shipment from order #86183 is out for delivery",
+      "Complete your Purchase"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "staybridgesuites@tx.ihg.com",
+    "count": 2,
+    "sample_subjects": [
+      "Your Reservation Cancellation # 78285195 at Staybridge Suites.",
+      "Your Reservation Confirmation # 81714804 at Staybridge Suites."
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "holidayinn@tx.ihg.com",
+    "count": 2,
+    "sample_subjects": [
+      "Your Reservation Cancellation # 35333175 at Holiday Inn Hotels & Resorts.",
+      "Your Reservation Confirmation # 44666824 at Holiday Inn Hotels & Resorts."
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "admin@uber.com",
+    "count": 2,
+    "sample_subjects": [
+      "Chris, your Uber account password was updated",
+      "Your Uber account verification code"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@mdc.mo.gov",
+    "count": 2,
+    "sample_subjects": [
+      "Thanks for Fishing in Missouri!",
+      "It's Almost Time to Renew Your License!"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "google-noreply@google.com",
+    "count": 2,
+    "sample_subjects": [
+      "Chris, take the next step on your Mac device by confirming your Google Account settings",
+      "[Reminder] You have Web & App Activity turned on"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@wetransfer.com",
+    "count": 2,
+    "sample_subjects": [
+      "Legacy Photo Lab sent you #22171 Chris Neal via WeTransfer",
+      "Legacy Photo Lab sent you #20635 Chris Neal via WeTransfer"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@mcak.com",
+    "count": 2,
+    "sample_subjects": [
+      "Loan Status Update",
+      "Loan Request Confirmation"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "micahandmichelle@pobox.com",
+    "count": 2,
+    "sample_subjects": [
+      "Webbs - song link",
+      "Merry Christmas from the Webbs"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "dubaic_hv4759pej@members.ebay.com",
+    "count": 2,
+    "sample_subjects": [
+      "Re: chne_4975 sent a message about Canon F-1 35mm SLR Film Camera w 1.8/50 Lens CLAD SEALS SR. 663674 TESTED EXC+++ #284911706779",
+      "Re: chne_4975 sent a message about Canon F-1 35mm SLR Film Camera w 1.8/50 Lens CLAD SEALS SR. 663674 TESTED EXC+++ #284911706779"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "j.cobb3@tcu.edu",
+    "count": 2,
+    "sample_subjects": [
+      "RE: Missions Board - Board Meeting Results",
+      "Missions Committee Proposal"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "secure@authentisign.com",
+    "count": 2,
+    "sample_subjects": [
+      "Signing complete: Christopher B and Michelle L Neal - RES-1010 Selle",
+      "Your signature is requested: Christopher B and Michelle L Neal - RES-1010 Selle"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "emails@brushfire.com",
+    "count": 1,
+    "sample_subjects": [
+      "Order Confirmation for 2026 LEAD Conference"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@email-freedommortgage.com",
+    "count": 1,
+    "sample_subjects": [
+      "Monday, May 25, Memorial Day\u2014Freedom Mortgage office closure."
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "jury@co.erath.tx.us",
+    "count": 1,
+    "sample_subjects": [
+      "Deferral Request Result - Donald R. Jones Justice Center - District Court"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "chad.wade@insightglobal.com",
+    "count": 1,
+    "sample_subjects": [
+      "Re: Praevius/Lead the Wild \u2014 TX Events Tracker weekly refresh (2026-05-18)"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "choiceprivileges_us@members.choicehotels.com",
+    "count": 1,
+    "sample_subjects": [
+      "CHOICE HOTELS - WE\u2019RE UPDATING OUR TERMS OF USE"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "customer.service@basspro.com",
+    "count": 1,
+    "sample_subjects": [
+      "Bass Pro Online Employee Order Cancelled - Order: W279604441"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply-team-member-travel@aa.com",
+    "count": 1,
+    "sample_subjects": [
+      "American Airlines Boarding Pass(es)"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@mail.yourgolfbooking.com",
+    "count": 1,
+    "sample_subjects": [
+      "Confirmation of your order at Tee It Up Indoor Golf"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@trackman.com",
+    "count": 1,
+    "sample_subjects": [
+      "Welcome to TrackMan"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "auth@trackman.com",
+    "count": 1,
+    "sample_subjects": [
+      "Confirm Email"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "donotreply@amano-one.com",
+    "count": 1,
+    "sample_subjects": [
+      "Parking Receipt - 03/31/2026"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "info@notifications.chick-fil-a.com",
+    "count": 1,
+    "sample_subjects": [
+      "Important updates to the Chick-fil-A One\u00ae Terms & Conditions, Chick-fil-A\u2019s Terms and Conditions of Use, and Privacy Policy"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@apge.com",
+    "count": 1,
+    "sample_subjects": [
+      "APG&E MyAccount: Thanks for Paying"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "gabe.carrillo@na-link.com",
+    "count": 1,
+    "sample_subjects": [
+      "From the Carrillos in Northern Asia"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@eclinicalmail.com",
+    "count": 1,
+    "sample_subjects": [
+      "Statement notification from your doctor's office"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "accountservice@mlb.com",
+    "count": 1,
+    "sample_subjects": [
+      "MLB Account Password Reset by Customer Service"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "josh@allenlawfirm.com",
+    "count": 1,
+    "sample_subjects": [
+      "Working Genius Assessment"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@email.freedommortgagepaperless.com",
+    "count": 1,
+    "sample_subjects": [
+      "New Escrow Analysis Statement Available"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "reservations@res-marriott.com",
+    "count": 1,
+    "sample_subjects": [
+      "Reservation Confirmation #83966738 for Courtyard by Marriott Dallas Midlothian at Midlothian Conference Center"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@connect.email.aa.com",
+    "count": 1,
+    "sample_subjects": [
+      "Your AAdvantage\u00ae number request"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "cs@appliancepartspros.com",
+    "count": 1,
+    "sample_subjects": [
+      "Shipping information Order #16597214 - AppliancePartsPros.com"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "reservations_v2_rzdq6vgm@chat.expedia.com",
+    "count": 1,
+    "sample_subjects": [
+      "Hotel Pearl on the Concho sent you a message"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "davidfowler1@windstream.net",
+    "count": 1,
+    "sample_subjects": [
+      "Fwd: Fly Rod Building Class!"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "drury@druryhotels.com",
+    "count": 1,
+    "sample_subjects": [
+      "Confirmation"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "avidhotels@tx.ihg.com",
+    "count": 1,
+    "sample_subjects": [
+      "Your Reservation Confirmation # 23835456 at avid."
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "epayment@cofo.edu",
+    "count": 1,
+    "sample_subjects": [
+      "Thank you for your payment"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@govee.com",
+    "count": 1,
+    "sample_subjects": [
+      "E-mail verification"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@pos.tractorsupply.com",
+    "count": 1,
+    "sample_subjects": [
+      "Your Tractor Supply Receipt"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "google-shopping-noreply@google.com",
+    "count": 1,
+    "sample_subjects": [
+      "Thank you for shopping with Google"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "wasgh-no-reply@hyatt.com",
+    "count": 1,
+    "sample_subjects": [
+      "Bill from your recent stay at Grand Hyatt Washington"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "3phqz0lx3ygys7h@marketplace.amazon.com",
+    "count": 1,
+    "sample_subjects": [
+      "Your Hydrogen Peroxide Order"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@shop.app",
+    "count": 1,
+    "sample_subjects": [
+      "Track your order from American Tall"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@t1.hpe-esp.hyatt.com",
+    "count": 1,
+    "sample_subjects": [
+      "Your World of Hyatt Membership Number"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@rewards.bestwestern.com",
+    "count": 1,
+    "sample_subjects": [
+      "Your profile has been updated"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "appleaccount@insideapple.apple.com",
+    "count": 1,
+    "sample_subjects": [
+      "Keep your Apple Account safe and secure."
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@email.apple.com",
+    "count": 1,
+    "sample_subjects": [
+      "Changes to the Apple Pay & Wallet Terms & Conditions"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "mhsupport@helloheart.com",
+    "count": 1,
+    "sample_subjects": [
+      "Your order from Hello Heart has shipped!"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@account.helloheart.com",
+    "count": 1,
+    "sample_subjects": [
+      "Did you try register to Hello Heart?"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "american.airlines@info.email.aa.com",
+    "count": 1,
+    "sample_subjects": [
+      "Your password was changed"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "loyalty@loyalty.ms.aa.com",
+    "count": 1,
+    "sample_subjects": [
+      "Welcome to the AAdvantage Program"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "southwestairlines@ifly.southwest.com",
+    "count": 1,
+    "sample_subjects": [
+      "Welcome to Rapid Rewards"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "trb@spargoinc.com",
+    "count": 1,
+    "sample_subjects": [
+      "TRB 104th Annual Meeting Registration Confirmation"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "hertznoreply@rentals.hertz.com",
+    "count": 1,
+    "sample_subjects": [
+      "Hertz Rental Agreement"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "thriftynoreply@rentals.thrifty.com",
+    "count": 1,
+    "sample_subjects": [
+      "Thrifty Updated Rental Receipt"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "garmin@services.garmin.com",
+    "count": 1,
+    "sample_subjects": [
+      "inReach Weather Update"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "garmin@s.garmin.com",
+    "count": 1,
+    "sample_subjects": [
+      "Important Garmin Explore App Update"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "teams@notifications.microsoft.com",
+    "count": 1,
+    "sample_subjects": [
+      "Welcome to Microsoft Teams"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no.reply@garmin.com",
+    "count": 1,
+    "sample_subjects": [
+      "Important inReach Plan Update"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@txfglss.com",
+    "count": 1,
+    "sample_subjects": [
+      "Your TPWD License Order Confirmation"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "mailer-daemon@mx0a-00353201.pphosted.com",
+    "count": 1,
+    "sample_subjects": [
+      "Returned mail: see transcript for details"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "info@themotelsafari.com",
+    "count": 1,
+    "sample_subjects": [
+      "Confirmed Reservation - Motel Safari - Confirmation #9413310988570"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "customerservice@agoda.com",
+    "count": 1,
+    "sample_subjects": [
+      "Cancelled Agoda Booking ID 750210334 Check-in September 17, 2024"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "product.support@garmin.com",
+    "count": 1,
+    "sample_subjects": [
+      "Re: Messenger App verification << Ref: 28048821K1 >> <Q#:1000083>"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "msa@communication.microsoft.com",
+    "count": 1,
+    "sample_subjects": [
+      "Updates to our terms of use"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "applepay@insideapple.apple.com",
+    "count": 1,
+    "sample_subjects": [
+      "Apple Pay is ready to use."
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "garmin@support.garmin.com",
+    "count": 1,
+    "sample_subjects": [
+      "Confirmation of email submission"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply.inreach@garmin.com",
+    "count": 1,
+    "sample_subjects": [
+      "Thanks for Activating Your inReach Mini 2"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@wgresorts.com",
+    "count": 1,
+    "sample_subjects": [
+      "Guest Statement"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "holidayinnexpress@mc.ihg.com",
+    "count": 1,
+    "sample_subjects": [
+      "Thank You for Your Stay at Holiday Inn Express Glenpool-Tulsa South"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "bestbuy@policyemail.bestbuy.com",
+    "count": 1,
+    "sample_subjects": [
+      "We're updating our privacy policy"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "texasbamboo@gmail.com",
+    "count": 1,
+    "sample_subjects": [
+      "Fwd: Your Tickets for Luke Bower at Common Grounds"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "customer-care@apge.com",
+    "count": 1,
+    "sample_subjects": [
+      "Welcome to APG&E"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@email.amctheatres.com",
+    "count": 1,
+    "sample_subjects": [
+      "Your AMC Order Number 850994696 from 6/28/2024"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "aushi-donotreply@hotels.ihg.com",
+    "count": 1,
+    "sample_subjects": [
+      "Billing"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "donotreply@studentclearinghouse.org",
+    "count": 1,
+    "sample_subjects": [
+      "Transcript Order #74138836: Electronic Transcript Retrieved"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "admin@ministrysafe.com",
+    "count": 1,
+    "sample_subjects": [
+      "Your MinistrySafe certificate"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@news.supercell.com",
+    "count": 1,
+    "sample_subjects": [
+      "Supercell ID terms of service update"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "staybridgesuites@mc.ihg.com",
+    "count": 1,
+    "sample_subjects": [
+      "Details for Your Upcoming Stay at Staybridge Suites, Confirmation # 62015889"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "membership@txfb.org",
+    "count": 1,
+    "sample_subjects": [
+      "Membership Dues Reminder - 2ZDQD8"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "bestbuyinfo@emailinfo.bestbuy.com",
+    "count": 1,
+    "sample_subjects": [
+      "Here's a receipt from your recent purchase."
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "dell_us@em.home.dell.com",
+    "count": 1,
+    "sample_subjects": [
+      "Your Dell support contract is expiring soon"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "holidayinn@mc.ihg.com",
+    "count": 1,
+    "sample_subjects": [
+      "Details for Your Upcoming Stay at Holiday Inn Hotels & Resorts, Confirmation # 44666824"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "notifications@agoda-messaging.com",
+    "count": 1,
+    "sample_subjects": [
+      "Inquiry sent to Blue Swallow Motel (Jul 3-4, 2023)"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "chat+6f95668f-f964-41c0-bc4f-591388796b2a@mail.remind.com",
+    "count": 1,
+    "sample_subjects": [
+      "New message from Laura Lewis' Bigscamp22 class"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@email.koa.com",
+    "count": 1,
+    "sample_subjects": [
+      "Kampgrounds of America, Inc: Verify Your Email"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "notifications@housecallpro.com",
+    "count": 1,
+    "sample_subjects": [
+      "Invoice 10165356 due from Jessie's Air Service - $79.00"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "paul.durbin@me.com",
+    "count": 1,
+    "sample_subjects": [
+      "Re: Neals - Men's Ministry Location"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "reservations_v2_10a3fafb-1f66-4c30-b868-f7ae24005026_v2@chat.expedia.com",
+    "count": 1,
+    "sample_subjects": [
+      "Hotel Best Western North Bryant Inn San Angelo sent you a message"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "l2x659r4qsj6hw1@marketplace.amazon.com",
+    "count": 1,
+    "sample_subjects": [
+      "Update from Seller on Order ID 113-8075895-8256267"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "discover@airbnb.com",
+    "count": 1,
+    "sample_subjects": [
+      "We\u2019re updating our Terms and Privacy Policy"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "newsletters@em.walmart.com",
+    "count": 1,
+    "sample_subjects": [
+      "Updates to the Walmart Terms of Use"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply_at_confirmation_zillow_com_kcf2nzw5wc_ff93855c@privaterelay.appleid.com",
+    "count": 1,
+    "sample_subjects": [
+      "Welcome to Zillow \u2014 we're glad you're here!"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "petsupplies@petsuppliesplusemail.com",
+    "count": 1,
+    "sample_subjects": [
+      "Email receipt"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "dv7dy5hsgqp8fgd@marketplace.amazon.com",
+    "count": 1,
+    "sample_subjects": [
+      "Update from Seller on Order ID\uff1a113-1520698-1814609"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "40hscr43qsg49nc@marketplace.amazon.com",
+    "count": 1,
+    "sample_subjects": [
+      "Update from Seller on Order ID 113-1664355-1317016"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "shendrix@agfinancial.org",
+    "count": 1,
+    "sample_subjects": [
+      "First Loan Payment Date"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "delivery@shopify.com",
+    "count": 1,
+    "sample_subjects": [
+      "Time to ship your items our way"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "roku@emailsn.roku.com",
+    "count": 1,
+    "sample_subjects": [
+      "We\u2019ve Updated our Privacy Policy"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@mail.zillow.com",
+    "count": 1,
+    "sample_subjects": [
+      "We are updating our Privacy Policy"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "donotreply@txfb-ins.com",
+    "count": 1,
+    "sample_subjects": [
+      "Your Texas Farm Bureau Insurance Document is Ready"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "rljvm40c3d22klb@marketplace.amazon.com",
+    "count": 1,
+    "sample_subjects": [
+      "Your recent order from PlusDigUSA (Amazon order: 113-1897123-7240218)"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "noreply@ncees.org",
+    "count": 1,
+    "sample_subjects": [
+      "NCEES Notification of Result Release"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "no-reply@youtube.com",
+    "count": 1,
+    "sample_subjects": [
+      "You can now choose your YouTube handle"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "pearsonvueconfirmation@pearson.com",
+    "count": 1,
+    "sample_subjects": [
+      "NCEES Appointment Reschedule"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "fwsharvestsurvey@fws.gov",
+    "count": 1,
+    "sample_subjects": [
+      "Christopher, thanks for registering with HIP! Take the National Harvest Survey"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "discover@card-e.em.discover.com",
+    "count": 1,
+    "sample_subjects": [
+      "New free benefit for you, Christopher: Online Privacy Protection"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "ntta@tpcdm.com",
+    "count": 1,
+    "sample_subjects": [
+      "REMINDER: Your recent contact with Adam at the NTTA"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "helpdesk@tarleton.edu",
+    "count": 1,
+    "sample_subjects": [
+      "Reminder: Your new Tarleton NTNET Account needs to be activated"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "customercontact@carringtonms.com",
+    "count": 1,
+    "sample_subjects": [
+      "New property report for 2935 E LOMBARD ST"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "scott.neal12@icloud.com",
+    "count": 1,
+    "sample_subjects": [
+      "Missouri With Da Bro\u2019s - Expense Summary"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "rtgreen@embarqmail.com",
+    "count": 1,
+    "sample_subjects": [
+      "practice"
+    ],
+    "category": "KEEP"
+  },
+  {
+    "email": "info@signupgenius.com",
+    "count": 18,
+    "sample_subjects": [
+      "Have you entered yet?",
+      "Know a teacher who deserves this?",
+      "Because of you, it all happens"
+    ],
+    "category": "UNSURE"
+  },
+  {
+    "email": "sarahbehm@thefoundrygr.org",
+    "count": 3,
+    "sample_subjects": [
+      "Year 4! \ud83d\udd25\ud83e\udde1\ud83d\udca5\ud83d\ude03",
+      "New Things",
+      "Grateful for an Incredible Year"
+    ],
+    "category": "UNSURE"
+  },
+  {
+    "email": "dallas6mb@gmail.com",
+    "count": 1,
+    "sample_subjects": [
+      "Praevius"
+    ],
+    "category": "UNSURE"
+  },
+  {
+    "email": "surveys@colosmharvest.com",
+    "count": 1,
+    "sample_subjects": [
+      "Colorado Parks & Wildlife 2024 Ptarmigan Survey"
+    ],
+    "category": "UNSURE"
+  },
+  {
+    "email": "panda76401@gmail.com",
+    "count": 1,
+    "sample_subjects": [
+      "List of Student Discounts"
+    ],
+    "category": "UNSURE"
+  },
+  {
+    "email": "summer@maglandbooks.com",
+    "count": 1,
+    "sample_subjects": [
+      "Lesson Plans"
+    ],
+    "category": "UNSURE"
+  },
+  {
+    "email": "no_reply@e.natchezss.com",
+    "count": 698,
+    "sample_subjects": [
+      "Hot Deals on Bulk Ammo \ud83d\udd25",
+      "\ud83d\udce6 FREE HAZMAT Starts Today",
+      "New Ammo Deals + $5 Shipping Sitewide"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "kohls@s.kohls.com",
+    "count": 678,
+    "sample_subjects": [
+      "STARTS TODAY: Low, low prices & up to 85% off clearance \ud83d\ude4c",
+      "20% off savings for your next \"add to cart\" moment \ud83d\ude0d",
+      "Take 20% off vacation styles for your next getaway \ud83e\udd29"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "store-news@amazon.com",
+    "count": 522,
+    "sample_subjects": [
+      "We found Cutting boards you might like",
+      "We found Cutting boards you might like",
+      "You received 90 days FREE with your purchase"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "petsmart@mail.petsmart.com",
+    "count": 421,
+    "sample_subjects": [
+      "Don't forget about your bonus gift from Shutterfly \ud83c\udf81",
+      "We miss you (see our sad, puppy dog eyes?)",
+      "Become a Treats Rewards Bestie \u2764\ufe0f"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "walgreens@eml.walgreens.com",
+    "count": 317,
+    "sample_subjects": [
+      "\ud83d\udd25 Soda Sale Alert!",
+      "Best Overall Swim Diaper, Now 15% Off",
+      "\ud83d\udcf0 This Week\u2019s Ad Is Ready"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "info@e.equifax.com",
+    "count": 312,
+    "sample_subjects": [
+      "Get peace of mind for just $1 for 30 days",
+      "Compare auto insurance quotes in minutes with QuoteWizard",
+      "Checked your credit score lately?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "friendupdates@facebookmail.com",
+    "count": 225,
+    "sample_subjects": [
+      "Brandon Wand \ud83d\ude0a just updated his status",
+      "Monica Wallace Andrews posted something new and it's getting attention",
+      "\u23f0 Scott Neal just posted a story that expires in 24 hours"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "email@deals.priceline.com",
+    "count": 220,
+    "sample_subjects": [
+      "Hotel deals tailored to you (yes, really)",
+      "Today's Top Trend: These hot deals.",
+      "We did the deal-hunting for you"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "daily@daily.pray.com",
+    "count": 190,
+    "sample_subjects": [
+      "Your Daily Prayer \ud83d\ude4f Proverbs 22:6",
+      "Your Daily Prayer \ud83d\ude4f 2 Samuel 14:24",
+      "Your Daily Prayer \ud83d\ude4f 2 Samuel 12:7"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "communications@resnexus.com",
+    "count": 172,
+    "sample_subjects": [
+      "Need Last Minute Plans? No Worries!",
+      "Spend Your Summer With Oakdale!",
+      "LOADING... Memorial Day Weekend Fun!!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "reachus@news.gohunt.com",
+    "count": 156,
+    "sample_subjects": [
+      "Last Chance: Up to 60% Off Hunting Gear",
+      "Sale Ends Tomorrow!",
+      "\ud83d\udcb0 Crispi, Stone Glacier, and More Are Now 2X Points!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "noreply@email.sonicdrivein.com",
+    "count": 132,
+    "sample_subjects": [
+      "Cheesy deal drop: $1.49\u00a0Mozz\u00a0Sticks \ud83e\udd24",
+      "$2 Snacks for Live Free, Win More \ud83e\udd2f",
+      "Late\u2011night cravings? We deliver."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "no-reply@sg.newsletter.agoda-emails.com",
+    "count": 123,
+    "sample_subjects": [
+      "Chris, top price drops in Tokyo, selected for you!",
+      "Chris, top price drops in Dallas (TX), selected for you!",
+      "Chris, top price drops in New York (NY), selected for you!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "support@e.usa.experian.com",
+    "count": 121,
+    "sample_subjects": [
+      "Christopher, transferring your $3,458 balance could bring you savings!",
+      "Christopher, say goodbye to interest payments for up to a year!",
+      "Christopher, transferring your card balance could bring you savings!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hello@grillrescue.com",
+    "count": 121,
+    "sample_subjects": [
+      "Made for Better Grill Days",
+      "The Longest-Lasting Sponge You'll Use \ud83e\uddfd",
+      "Two Gloves, One Mission: Protection"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "no-reply@email.alltrails.com",
+    "count": 106,
+    "sample_subjects": [
+      "Give back for National Trails Day\u00ae",
+      "Now better than ever (and 50% off!)",
+      "Forest bathing, peaceful places, and more"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "support@americantall.com",
+    "count": 106,
+    "sample_subjects": [
+      "Up to 40% Off: Long Weekend Style",
+      "Memorial Day Sale Starts Now",
+      "25% Off Tops Starts Now"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "nightly@nightly.pray.com",
+    "count": 87,
+    "sample_subjects": [
+      "Your Nightly Prayer \ud83c\udf19 Psalm 40:1",
+      "Your Nightly Prayer \ud83c\udf19 Psalm 36:9",
+      "Your Nightly Prayer \ud83c\udf19 Psalm 33:12"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "support@marketing.onxmaps.com",
+    "count": 80,
+    "sample_subjects": [
+      "Wise Words, Big Footsteps",
+      "Built for Teams Who Trust onX",
+      "Reminder: Enter To Win a CO Bull Elk Hunt"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hello@updates.transunion.com",
+    "count": 71,
+    "sample_subjects": [
+      "Time to check your credit report, Christopher",
+      "Your new credit card might be waiting for you, Christopher",
+      "Christopher, explore popular cards"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "noreply@h5.hilton.com",
+    "count": 71,
+    "sample_subjects": [
+      "Chris, enjoy an intro annual fee offer + earn 130K Bonus Points",
+      "New Offer: Earn up to 4,000 Bonus Points on every stay",
+      "Chris, enjoy a $0 intro annual fee for the first year, then $150\u2020"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "info@members.netflix.com",
+    "count": 70,
+    "sample_subjects": [
+      "What did you think of The Waterfront?",
+      "Looking for a game to play on your TV?",
+      "Netflix tonight?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "newsletters@audible.com",
+    "count": 69,
+    "sample_subjects": [
+      "Hundreds of titles, up to 80% off!",
+      "Hundreds of titles, up to 80% off!",
+      "Hundreds of titles, up to 80% off!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "marketing.department@email-freedommortgage.com",
+    "count": 68,
+    "sample_subjects": [
+      "You\u2019re in! Open to unlock smarter homeownership.",
+      "The spring homebuying market is heating up.",
+      "Big news: Your mortgage is about to get easier."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "venmo@email.venmo.com",
+    "count": 64,
+    "sample_subjects": [
+      "Paying someone new? Make your next purchase stress-free.",
+      "Cash back you want to get your hands on",
+      "Earn cash back when you check out with Venmo"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "cheapcaribbean.comcruises@email.nlg.com",
+    "count": 61,
+    "sample_subjects": [
+      "Sea you this summer \ud83d\udc4b",
+      "Just docked: balconies from $272\ud83d\udea2",
+      "April Bonus Event: Fresh air and fresh fares await\ud83c\udf37"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "marketplace-messages@amazon.com",
+    "count": 61,
+    "sample_subjects": [
+      "Christopher B. Neal, will you rate your transaction at Amazon.com?",
+      "Christopher B. Neal, will you rate your transaction at Amazon.com?",
+      "Christopher B. Neal, will you rate your transaction at Amazon.com?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "newsletter@reply.agoda-emails.com",
+    "count": 58,
+    "sample_subjects": [
+      "Hey Chris, check out the top travel deals for this week!",
+      "Plan your dream trip: Travel Tips from top travel influencers",
+      "Hey Chris, check out the top travel deals for this week!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "support@email.eero.com",
+    "count": 57,
+    "sample_subjects": [
+      "Your eero week in review - 05/24/2026",
+      "Holiday weekend savings end soon",
+      "Memorial Day savings are here"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "mchf@mochf.org",
+    "count": 57,
+    "sample_subjects": [
+      "May is American Wetlands Month \ud83e\udda6",
+      "Every day is Earth Day for MCHF \ud83c\udf0e",
+      "Saturday afternoon plans? Preserved at the Hi-Pointe Theatre"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "tpwd@service.govdelivery.com",
+    "count": 52,
+    "sample_subjects": [
+      "Take Your Hunting Skills Further with TPWD\u2019s Explore Bowhunting Program",
+      "Federal Red Snapper Season Opens May 22",
+      "Your must-have fishing resource."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "mint@em1.mint.intuit.com",
+    "count": 51,
+    "sample_subjects": [
+      "Review your weekly summary - 07/02/2023 to 07/08/2023",
+      "How did your spending stack up last month?",
+      "Review your weekly summary - 06/25/2023 to 07/01/2023"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "marriottbonvoy@email-marriott.com",
+    "count": 49,
+    "sample_subjects": [
+      "Chris, celebrate America\u2019s 250th in the mountains",
+      "Get Away for 20% Less, Chris \u26f1\ufe0f",
+      "It\u2019s Your Chance to Win Big This Memorial Day"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "pray-team@email.pray.com",
+    "count": 48,
+    "sample_subjects": [
+      "Why does Jerusalem spark such fierce opinions?",
+      "What if this cloth still points to Him?",
+      "Your next brave step starts in God's Word."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "garmin@americas.garmin.com",
+    "count": 46,
+    "sample_subjects": [
+      "Save Big This Father\u2019s Day",
+      "Find the Perfect Gift for Mom",
+      "Have Fun with Garmin Connect"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hello@adrifthospitality.com",
+    "count": 44,
+    "sample_subjects": [
+      "Three Ways To Stay Featuring Bowline Hotel!",
+      "National Rescue Dog Day? Pets Stay Free! \ud83d\udc3e",
+      "Looking to Get Away? There's Two Ways to Stay!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "rei_email@email.rei.com",
+    "count": 44,
+    "sample_subjects": [
+      "Chris, you ALMOST missed these deals \ud83d\ude2e\u200d\ud83d\udca8",
+      "Chris, Anniversary Sale ends TOMORROW",
+      "Turn these deals into gear before they disappear"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "reply@maxpreps-email.com",
+    "count": 42,
+    "sample_subjects": [
+      "MaxPreps Ranking Update for Stephenville FAITH Basketball",
+      "MaxPreps Ranking Update for Stephenville FAITH Basketball",
+      "MaxPreps Ranking Update for Stephenville FAITH Basketball"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "mail@update.strava.com",
+    "count": 41,
+    "sample_subjects": [
+      "Streaks 101: How it works",
+      "Kyle Taylor gave you kudos!",
+      "\ud83d\udea8 Final, final call: 25% off"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "ebay@reply.ebay.com",
+    "count": 38,
+    "sample_subjects": [
+      "Hurry! Last day for 4th of July savings.",
+      "Add a backup payment method for a seamless checkout",
+      "Get in, we're going on a summer adventure"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "mail@eg.expedia.com",
+    "count": 35,
+    "sample_subjects": [
+      "Here\u2019s your May One Key statement",
+      "Find your perfect weekend trip",
+      "Your next stay, half price\u2014one day only"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "newsletter@email.ticketmaster.com",
+    "count": 35,
+    "sample_subjects": [
+      "MercyMe, Chris Janson, Jim Gaffigan & more near you!",
+      "Kelsea Ballerini, The Pink Floyd Laser Spectacular, Kansas & more near you!",
+      "for KING & COUNTRY: 1 Day Left To Buy Tickets!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "enews@gunbroker.com",
+    "count": 35,
+    "sample_subjects": [
+      "Shop Iconic Guns From the Movies",
+      "Hot Auctions Pistols: Hellcat, Sig P320, Glock 17, Colt Python, Taurus GX4, and more...",
+      "Auctions Ending Tonight! \u23f3 You don't want to miss these!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "deals@email.bestwesternrewards.com",
+    "count": 32,
+    "sample_subjects": [
+      "Ends May 24: Beaches, Lakes, Mountains and More.",
+      "Long Weekend Getaways. 15% Off.",
+      "Your Next Story Starts Here"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hello@e.roadtrippers.com",
+    "count": 30,
+    "sample_subjects": [
+      "Last chance: Memorial Day savings end tonight",
+      "Last Chance: 50% Off RV Pro Ends Soon",
+      "Start summer with $10 off Roadtrippers"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "info@feather-craft.com",
+    "count": 30,
+    "sample_subjects": [
+      "Remembrance",
+      "Inside the Sale of R.L. Winston",
+      "New Colors from Hatch"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "notification@facebookmail.com",
+    "count": 30,
+    "sample_subjects": [
+      "Cornerstone Church: \"From Palm Sunday to...\"",
+      "Cornerstone Church: \"When God says 'no' to...\"",
+      "We\u2019re updating our Terms"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "close_friend_updates@facebookmail.com",
+    "count": 29,
+    "sample_subjects": [
+      "\ud83d\udcac Becky Nelson commented: \"Wow!...\"",
+      "Update for you from Barbara Nash Schipper",
+      "\ud83d\udcac Billy Andrews commented: \"Sorry for your loss buddy.  Praying for you and your family.\""
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "vipclub@loyalty.texasroadhouse.com",
+    "count": 29,
+    "sample_subjects": [
+      "Join Us Early On Memorial Day",
+      "Made-From-Scratch for Mom",
+      "Thank You, Teachers and Nurses!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "guest-relations@cofo.edu",
+    "count": 29,
+    "sample_subjects": [
+      "QUILTS & AMERICA250\ud83c\udf96\ufe0f",
+      "March Madness: Championship with Student-Made.",
+      "A True Purchase With a Purpose"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "donotreply@amazon.com",
+    "count": 29,
+    "sample_subjects": [
+      "Did your recent Amazon order meet your expectations? Review it on Amazon",
+      "Did your recent Amazon order meet your expectations? Review it on Amazon",
+      "Did your recent Amazon order meet your expectations? Review it on Amazon"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "guest-relations-cofo.edu@shared1.ccsend.com",
+    "count": 25,
+    "sample_subjects": [
+      "Give the Gift of Student-Made. \ud83c\udf39",
+      "Embrace the Warmth of the Season!",
+      "Products to Restock Your Pantry"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hello@atwoods.com",
+    "count": 24,
+    "sample_subjects": [
+      "Brian's Buy of The Week, Prices Good Thru 6/14!",
+      "Milwaukee Summer Savings Starts Tomorrow! \ud83c\udf1e",
+      "Final Spring Flash Sale Drop! \ud83c\udf1e"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "search@cmpr.kayak.com",
+    "count": 24,
+    "sample_subjects": [
+      "Don\u2019t forget your flight to Chicago.",
+      "Don\u2019t forget your flight to Anchorage.",
+      "Knock, knock. It\u2019s Anchorage."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "no-reply@em-s.dropbox.com",
+    "count": 24,
+    "sample_subjects": [
+      "Access your files anywhere",
+      "Need help choosing? See plans side by side.",
+      "Have you seen these new features?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "pupdate@akc.org",
+    "count": 24,
+    "sample_subjects": [
+      "44 Weeks: Help your dog stay calm during thunderstorms",
+      "From Puppy To Adult Food? It\u2019s Time.",
+      "40 Weeks: Why does my puppy go wild at night?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "messages@email.edmunds.com",
+    "count": 23,
+    "sample_subjects": [
+      "The most affordable new cars. Ranking all hybrids. What's my car worth?",
+      "Tested: Is the New Mazda CX-5 Better Than the CX-50?",
+      "List: Most fuel-efficient cars. Best SUV savings. What's a pre-paid maintenance plan?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "pandora@ac.pandora.com",
+    "count": 23,
+    "sample_subjects": [
+      "\ud83c\udf3f Music for National Self Care Day",
+      "\ud83c\udfb5 Monthly Music Mashup: Discover Your Next Favorite Artist!",
+      "\ud83c\udfa7 Jumpstart your long weekend \u2728"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "info@mild2wildrafting.com",
+    "count": 22,
+    "sample_subjects": [
+      "Plan your 2026 escape into the wild!",
+      "Fall adventures await!",
+      "Salt River Updates, Featured Trips, and Fun News!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hello@akcpetinsurance.com",
+    "count": 22,
+    "sample_subjects": [
+      "Get ready for the most epic summer with your pup",
+      "Let\u2019s celebrate National Pet Month!",
+      "Safety first! Let\u2019s build a first aid kit for your pup"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "forkingandcountry@cw.artistic.io",
+    "count": 20,
+    "sample_subjects": [
+      "Experience \u2018the most beautiful colours\u2019 live \ud83c\udfa8\ud83c\udfb6",
+      "\ud83d\udea8 New album. New tour. New for KING + COUNTRY is here! \ud83c\udfb6\ud83c\udfa8",
+      "'NO TURNING BACK' DVDs are here \ud83d\udcc0 (& shipping globally.. \ud83c\udf0f)"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "newsletter@list.rockauto.com",
+    "count": 20,
+    "sample_subjects": [
+      "RockAuto May Newsletter",
+      "RockAuto April Newsletter",
+      "RockAuto March Newsletter"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "no-reply@channels.primevideo.com",
+    "count": 20,
+    "sample_subjects": [
+      "New episodes of your PBS KIDS favorites are here!",
+      "Donkey Hodie is back with brand-new episodes!",
+      "New episodes of Lyla in the Loop are here!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "shop@cinestillfilm.com",
+    "count": 20,
+    "sample_subjects": [
+      "Introducing Ektracolor Pro & Ektapan from Eastman Kodak! \ud83c\udf9e\ufe0f\ud83c\udf9e\ufe0f",
+      "400D In 4x5 Is Back In Stock! \ud83c\udf89",
+      "\ud83d\udcc6 Last Day for Holiday Shipping!\ud83c\udf84"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "uber@uber.com",
+    "count": 19,
+    "sample_subjects": [
+      "Reserve your ride in advance",
+      "Your safety drives us",
+      "Our road to zero emissions"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "men@northtexas.ag",
+    "count": 19,
+    "sample_subjects": [
+      "Men's Conference 2026 Workshops",
+      "Men's Conference 2026!",
+      "Men's Conference 2025!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hello@contact.helloheart.com",
+    "count": 19,
+    "sample_subjects": [
+      "\ud83d\udca1You\u2019ve got a new personalized insight!",
+      "Do you need help?",
+      "It's been a few weeks, Christophe"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "emails@emails.cinemark.com",
+    "count": 19,
+    "sample_subjects": [
+      "Our holiday offers are calling it a wrap! \ud83c\udf81",
+      "Exciting events\u2014coming to a big screen near you!",
+      "See what's New & Now at Cinemark"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hteao@c.pxsmail.com",
+    "count": 18,
+    "sample_subjects": [
+      "Some secrets are too good to keep \ud83e\udd2b",
+      "Here\u2019s to summer sippin\u2019 \u2600\ufe0f",
+      "2-for-$12 Memorial Day gallons are here! \ud83c\uddfa\ud83c\uddf8"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "info@mail.ultimate-guitar.com",
+    "count": 18,
+    "sample_subjects": [
+      "\u2600\ufe0f Welcome spring with 90% off",
+      "\ud83d\udd25 Annual access for just $24.99",
+      "\ud83d\udd25 Annual access for just $24.99"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "one@email.chick-fil-a.com",
+    "count": 18,
+    "sample_subjects": [
+      "Spring is made for celebrating \ud83e\udd73",
+      "How will you get your ranch on?",
+      "Your morning comfort food awaits"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "news@alaskaguidecreations.com",
+    "count": 16,
+    "sample_subjects": [
+      "Father's Day Sale: Now thru 6/14",
+      "Find Your Fit: AGC Size Guide",
+      "Spring Cleaning Sale: Save 30% Off Select Gear"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "inq@curiositybox.com",
+    "count": 16,
+    "sample_subjects": [
+      "Your Free Box Is Waiting!",
+      "Start Wrinkling Your Brain",
+      "\u2622\ufe0f Our Most Dangerous Shirt To-Date"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "noreply@uber.com",
+    "count": 16,
+    "sample_subjects": [
+      "Quick trips matter too, Chris",
+      "Make your destination feel closer, Chris",
+      "Sit back, relax, and request a ride anytime \ud83d\ude97"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "info@griefshare.org",
+    "count": 16,
+    "sample_subjects": [
+      "Remembering Mom webinar offers support this Mother\u2019s Day",
+      "Chris, now\u2019s the time to schedule your 2025 GriefShare group.",
+      "\ud83d\udc49\ud83c\udffb Spanish GriefShare is now available for presale."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "cs@prepare-enrich.com",
+    "count": 15,
+    "sample_subjects": [
+      "Trainer Info Session starts soon!",
+      "Join us tomorrow - Trainer Role Info Session",
+      "Explore Becoming a Trainer (Info Session Invite)"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "noreply@mail.audible.com",
+    "count": 15,
+    "sample_subjects": [
+      "Don't forget your 2 free audiobooks with your 30-day trial",
+      "Get 2 free audiobooks with your 30-day trial",
+      "What it takes to create Harry Potter: The Full-Cast Audio Editions"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "insight.for.living@insight.org",
+    "count": 15,
+    "sample_subjects": [
+      "Who Is It That God Will Greatly Use?",
+      "Why Did Luci Swindoll Have So Much Joy?",
+      "IFL Wraps Up Another Year of Fruitful Ministry"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "news@email.bestwesternrewards.com",
+    "count": 15,
+    "sample_subjects": [
+      "Find Your Next Trail AND Save 15%",
+      "Your Account Summary: Cities with a Story to Tell",
+      "Your Account Summary: Travel with Purpose This February"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "microchip@akcreunite.org",
+    "count": 15,
+    "sample_subjects": [
+      "Save 15% On Collar Tags and Collars For Pet ID Week!",
+      "Keep Your Pet Safe And Found! Plus, Save 10%!",
+      "Thankful For FREE Shipping And 10% Savings!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "reply@clippings.stihldealer.net",
+    "count": 15,
+    "sample_subjects": [
+      "[VIDEO] \ud83c\udf84\ud83c\udf1f Holiday Magic is Here!",
+      "Hurry! Get STIHL under your \ud83c\udf84",
+      "Time's running out for STIHL gifts"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "support@eero.com",
+    "count": 15,
+    "sample_subjects": [
+      "Your eero week in review - July 21, 2024",
+      "Make better connections with eero.",
+      "Shop early Prime Day deals now"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "no-reply@mail.yelp.com",
+    "count": 15,
+    "sample_subjects": [
+      "Mother\u2019s Day brunches in Stephenville",
+      "Choose your brunch faves in Stephenville!",
+      "Discover your next favorite brunch"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "sonic@qualtrics-survey.com",
+    "count": 14,
+    "sample_subjects": [
+      "Chris, we want to hear from you.",
+      "Chris, tell us what you think.",
+      "Chris, we want to hear from you."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "rewards@e-rewards.dominos.com",
+    "count": 13,
+    "sample_subjects": [
+      "Congrats \u2013 you've earned the biggest Domino's reward! \ud83d\ude4c \ud83c\udf55",
+      "Congrats \u2013 you've earned the biggest Domino's reward! \ud83d\ude4c \ud83c\udf55",
+      "Congrats \u2013 you've earned the biggest Domino's reward! \ud83d\ude4c \ud83c\udf55"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "bathandbodyworks@w2.bathandbodyworks.com",
+    "count": 13,
+    "sample_subjects": [
+      "today only! $1.99 passport to the perfect pout. \ud83d\udc44",
+      "\ud83c\udf81 unwrap the magic (and scents) of the season.",
+      "snag $1, $2 and $3 gifts \ud83d\udecd\ufe0f \ud83d\udecd\ufe0f\ud83d\udecd\ufe0f before the holiday hits."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "katedenning2078-gmail.com@shared1.ccsend.com",
+    "count": 13,
+    "sample_subjects": [
+      "Run morning & evening weekend!",
+      "Run in Graham this weekend!",
+      "3 great runs to choose from this weekend!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hgv@travel.hiltongrandvacations.com",
+    "count": 13,
+    "sample_subjects": [
+      "CHRIS, Your 25,000 Hilton Honors Points Await",
+      "Yes, CHRIS: We're Offering You 50K Hilton Honors Points",
+      "Inside, CHRIS: You've Got Vacation Savings To Claim PLUS 50K Hilton Honors Points"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "blink@hello.blink.com",
+    "count": 12,
+    "sample_subjects": [
+      "55% off vacation-ready security \u2708\ufe0f",
+      "Save up to 55% on summer-ready security \ud83d\ude0e",
+      "Pre-order new 2K+ doorbells now \ud83c\udfe1\u2728"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "no-reply@amazonmusic.com",
+    "count": 12,
+    "sample_subjects": [
+      "New podcast episodes are waiting for you.",
+      "New podcast episodes are waiting for you.",
+      "Amazon Music listeners: Discover your podcast picks."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "americanairlinescenter@engage.ticketmaster.com",
+    "count": 12,
+    "sample_subjects": [
+      "Dallas Stars Playoff Suite Rentals - On Sale Now!",
+      "\ud83c\udfac A Night in Dallas: The Sequel \u2013 Wings vs. Fever at AAC on August 1",
+      "Presale for Summer Worship Nights starts NOW!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "marketing@ussandandgravel.com",
+    "count": 12,
+    "sample_subjects": [
+      "Decomposed Granite Only 98.00 Per Yard April Only!",
+      "Did You Know?",
+      "New Year for New Innovations"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "exclusive@e-exclusive.dominos.com",
+    "count": 12,
+    "sample_subjects": [
+      "Domino's Customer Satisfaction Survey",
+      "NOT-SO-SUBTLE REMINDER: FREE Medium 2-Topping Pizza \ud83d\udc47",
+      "\ud83d\udc4b Redeem your FREE Medium 2-Topping Pizza NOW"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "expedia@expediamail.com",
+    "count": 12,
+    "sample_subjects": [
+      "Chris, review your stay at Best Western Route 66 Rail Haven",
+      "Chris, review your stay at Shamrock Country Inn",
+      "Chris, review your stay at Shamrock Country Inn"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "no-reply_at_email_alltrails_com_wms6g45mq8_a3bc1e2e@privaterelay.appleid.com",
+    "count": 12,
+    "sample_subjects": [
+      "Stay on the right path with these features",
+      "Give the last-minute gift that will last",
+      "Give the best gift for Valentine\u2019s, Galentine\u2019s, and Palentine\u2019s"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "kate@racedayeventservices.ccsend.com",
+    "count": 11,
+    "sample_subjects": [
+      "Run Saturday in Gustine!!!",
+      "Run this Saturday in Denton or Brazos !!!",
+      "Glow Run this Sunday in Stephenville!!!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "opentable@mgs.opentable.com",
+    "count": 11,
+    "sample_subjects": [
+      "The Edit: this month\u2019s restaurant picks",
+      "Friends in Town is back: One night. Two chefs.",
+      "Turn every booking into rewards"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "info@hdpiano.com",
+    "count": 11,
+    "sample_subjects": [
+      "2 new piano hits just landed \ud83c\udfb9",
+      "22% off? That's a MONSTROUS deal.",
+      "Get 20% OFF: Summer Savings End Soon \u231b"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "news@marketing.t-mobile.com",
+    "count": 11,
+    "sample_subjects": [
+      "Christopher, get iPhone 16 PRO ON US",
+      "Christopher, save on iPhone ON US & more with great deals.",
+      "Christopher, your unused benefits are waiting for you"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "pam@usequipmentrentals.com",
+    "count": 11,
+    "sample_subjects": [
+      "U.S. Rentals Savings",
+      "NEW at U.S. Rentals!",
+      "Join us in Eastland!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "ebay@ebay.com",
+    "count": 11,
+    "sample_subjects": [
+      "Patios. Plants. Pops of color. Must be spring.",
+      "Road trip season is around the corner",
+      "Celebrating Black excellence, all day every day"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "enews@news.akc.org",
+    "count": 10,
+    "sample_subjects": [
+      "How Does a Puppy's Mind Develop?",
+      "The Most Popular Dog Breeds of 2025 Announced!",
+      "Top 10 Dog Breeds of the 1930s"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "417homeloans@fbhl.com",
+    "count": 10,
+    "sample_subjects": [
+      "Wishing You a Joyful Easter \ud83d\udc23",
+      "Wishing You a Happy New Year!",
+      "Happy Birthday!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "gyms.noreply@email.planetfitness.com",
+    "count": 10,
+    "sample_subjects": [
+      "Ends tomorrow: join for $1 down & $15 a month",
+      "Flash Sale Ends Tonight! $1 Enrollment Final Hours",
+      "\ud83d\udea8 Flash Sale: Two Days Only \ud83d\udea8"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "email@e.cheapcaribbean.com",
+    "count": 10,
+    "sample_subjects": [
+      "Check Out These Fang-tastic Cruise Fares \ud83d\udc40\ud83d\udef3\ufe0f",
+      "Cruising for a Vacay? Check Out This Deal \ud83d\udc40\ud83d\udef3\ufe0f",
+      "Set Sail & Save \ud83e\udd29"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "notification@priority.facebookmail.com",
+    "count": 10,
+    "sample_subjects": [
+      "Top posts on Facebook: posts from Myranda Randi and more",
+      "Top posts on Facebook: posts from Tony Kourtney Landes and more",
+      "Top posts on Facebook: posts from Autumn Richardson Beavers and more"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "yourihgstay@express.medallia.com",
+    "count": 9,
+    "sample_subjects": [
+      "Tell Us About Your Recent Stay",
+      "One more chance to tell us what you think and enter to win 25,000 IHG One Rewards Points",
+      "One more chance to tell us what you think"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "marketing@txfb-ins.com",
+    "count": 9,
+    "sample_subjects": [
+      "Spring Adventures Across Texas",
+      "Have Yourself a Safe, Cozy Winter",
+      "Happy Thanksgiving from Texas Farm Bureau Insurance"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hyatt@em.hyatt.com",
+    "count": 9,
+    "sample_subjects": [
+      "It\u2019s Your Last Chance to Enjoy 25% off Points",
+      "Save 25% on Points\u2014and Enjoy Free Nights Sooner",
+      "Reminder: Register to Earn 2X Night Credits with a Glamping Getaway"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "akcshop@akc.org",
+    "count": 9,
+    "sample_subjects": [
+      "Celebrate your Havanese! \ud83d\udc3e",
+      "Show your Havanese some extra \u2764\ufe0f today!",
+      "\ud83d\udea8 FLASH SALE! Get up to 75% OFF! \ud83d\udea8"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "no-reply@18birdies-updates.com",
+    "count": 8,
+    "sample_subjects": [
+      "Golfers You May Know on 18Birdies",
+      "Michael's score is live",
+      "Michael just logged a round"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "honors@h1.hilton.com",
+    "count": 8,
+    "sample_subjects": [
+      "Chris, Bonus Points + a free night offer = summer fun!",
+      "Chris, spring into free nights",
+      "Chris, get closer to your first free night."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "reply@msg.ford.com",
+    "count": 7,
+    "sample_subjects": [
+      "Chris, a special delivery awaits",
+      "Chris, where will 20% off Ford accessories take you?",
+      "Hi, Chris. Inside this month's Ford newsletter"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hello@email.health.amazon.com",
+    "count": 7,
+    "sample_subjects": [
+      "A provider is ready for you",
+      "Meet Health AI: your personal health agent",
+      "Direct message care for $0 with Prime"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "support@workinggenius.com",
+    "count": 7,
+    "sample_subjects": [
+      "Why Working Genius Works",
+      "Create Clarity",
+      "Smart vs Healthy"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hgv@travel2.hiltongrandvacations.com",
+    "count": 7,
+    "sample_subjects": [
+      "CHRIS: Vacation Savings + 50,000 Hilton Honors Points Are Waiting",
+      "CHRIS, 50,000 Hilton Honors Points Await After Your Vacation",
+      "Chris, Your Vacation Can Get You $100 Back"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "info@e.savvymoney.com",
+    "count": 6,
+    "sample_subjects": [
+      "Chistopher, here's your credit score refresh.",
+      "Here are your monthly credit score highlights, Chistopher.",
+      "Here are your monthly credit score highlights, Chistopher."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "noreply@rockauto.com",
+    "count": 6,
+    "sample_subjects": [
+      "Wholesaler Closeout Parts!",
+      "Wholesaler Closeout Parts!",
+      "Wholesaler Closeout Parts!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "bathandbodyworks@e2.bathandbodyworks.com",
+    "count": 6,
+    "sample_subjects": [
+      "FYI: our Rewards program terms have changed.",
+      "a whole world of body care awaits...",
+      "expiring TODAY: your $10 off $30. \ud83d\ude31"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "dominos@dominosemail.smg.com",
+    "count": 6,
+    "sample_subjects": [
+      "Your Chance to Win a $25 Domino\u2019s e-Gift Card!",
+      "Your Chance to Win a $25 Domino\u2019s e-Gift Card!",
+      "Your Chance to Win a $25 Domino\u2019s e-Gift Card!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "chase@e.chase.com",
+    "count": 6,
+    "sample_subjects": [
+      "Good news: Christopher, you may qualify for more spending power if you update your income",
+      "Coming soon: your eligible Chase cards will be ready to use with Paze",
+      "Christopher, we're improving your travel and purchase protection benefits experience"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "info@pels.texas.gov",
+    "count": 6,
+    "sample_subjects": [
+      "Join Our Webinar",
+      "TBPELS eNewsletter",
+      "TBPELS eNewsletter"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "bestwestern@express.medallia.com",
+    "count": 6,
+    "sample_subjects": [
+      "Reminder \u2013 Quick survey \u2013 Please Tell Us About Your Stay at Best Western Regency Inn & Suites",
+      "Please share your feedback Best Western Regency Inn & Suites",
+      "Reminder \u2013 Quick survey \u2013 Please Tell Us About Your Stay at Best Western Plus DFW Airport Suites"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "reviews@harborfreight.com",
+    "count": 6,
+    "sample_subjects": [
+      "Rate and review your recent purchase",
+      "How many stars would you give us?",
+      "Rate and review your recent purchase"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "store+5406654554@m.shopifyemail.com",
+    "count": 6,
+    "sample_subjects": [
+      "CYBER MONDAY 35% OFF",
+      "How does 20% OFF Sound?",
+      "NEW Dual Action OTF's"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "search@compare.kayak.com",
+    "count": 6,
+    "sample_subjects": [
+      "Future Flights from Dallas to Washington, D.C., starting at $299",
+      "Future Flights from Dallas to Washington, D.C., starting at $249",
+      "\u2708\ufe0fThis is the best time to fly to Washington, D.C.."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "casey@usequipmentrentals.com",
+    "count": 6,
+    "sample_subjects": [
+      "FLASH SPECIAL!",
+      "Keeping Track - U.S. Rentals",
+      "Get Your Projects Moving!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "bbagnell1@sum.edu",
+    "count": 6,
+    "sample_subjects": [
+      "Join Us in Equipping His Church for the Billion Soul Harvest",
+      "Enhance Your Ministry Skills: Watch Our Continuing Education Sample Video",
+      "Discover Our Discipleship Training Content: Watch the Sample Video"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "faith@ussandandgravel.com",
+    "count": 6,
+    "sample_subjects": [
+      "New Sports Field Materials!",
+      "ECLA Livestock Show",
+      "Meet our Team!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "messages@priority.facebookmail.com",
+    "count": 5,
+    "sample_subjects": [
+      "\ud83d\udcec Summer sent you a message",
+      "\ud83d\udcec Summer sent you a message",
+      "\ud83d\udcec George and Michelle sent you messages"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "sensi@mc2.copeland.com",
+    "count": 5,
+    "sample_subjects": [
+      "Easing demand on the energy grid brings a wealth of benefits",
+      "Your monthly usage report is here, Chris",
+      "Easing demand on the energy grid brings a wealth of benefits"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "updates@workinggenius.com",
+    "count": 5,
+    "sample_subjects": [
+      "Is Working Genius Certification Right for You?",
+      "Is Certification Right for You?",
+      "Working Genius has Exploded!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "no-reply@4honline.com",
+    "count": 5,
+    "sample_subjects": [
+      "On the Road with Food Science: Summer Camp Opportunity",
+      "4-H Fashion and Duds to Dazzle Projects-Workshop and Contest Info!",
+      "3rd Annual Lone Star 4-H Splash Camp"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "no-reply@parks.reserveamerica.com",
+    "count": 5,
+    "sample_subjects": [
+      "Thanks for visiting a Texas State Park. Your feedback is appreciated.",
+      "Thanks for visiting a Texas State Park. Your feedback is appreciated.",
+      "Thanks for visiting a Texas State Park. Your feedback is appreciated."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "no-reply@hilton.com",
+    "count": 5,
+    "sample_subjects": [
+      "We hope you enjoyed your stay at the Hampton Inn and Suites by Hilton - Plano Dallas, TX - come again soon!",
+      "We hope you enjoyed your stay at the Doubletree Hotels - Memphis, TN - come again soon!",
+      "We hope you enjoyed your stay at the Hilton Garden Inn - Washington, DC U.S. Capitol - come again soon!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "reply@fans.maxpreps-email.com",
+    "count": 5,
+    "sample_subjects": [
+      "New article posted for Stephenville FAITH Boys Varsity Basketball",
+      "MaxPreps Ranking Update for Stephenville FAITH Basketball",
+      "MaxPreps Ranking Update for Stephenville FAITH Basketball"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "reply@email.druryhotels.com",
+    "count": 5,
+    "sample_subjects": [
+      "Save 10% on Easter & Spring Travel",
+      "Now Open! Save with Exclusive Rates in Charleston, SC",
+      "Save up to 20% at Select Hotels this Spring"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "info@agfinancial.org",
+    "count": 5,
+    "sample_subjects": [
+      "2025 Ministers' Tax Guide. For you. On us.",
+      "\"Mary, you have found favor with God.\"",
+      "What an AGFinancial investment really does."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "salesandmarketing-cofo.edu@shared1.ccsend.com",
+    "count": 5,
+    "sample_subjects": [
+      "Chris Make Winter Brighter with a Retreat to The Keeter Center",
+      "Chris Make Winter Brighter with a Retreat to The Keeter Center",
+      "Chris Give the Ultimate Gift"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "no-reply.news@home-internet.t-mobile.com",
+    "count": 5,
+    "sample_subjects": [
+      "Christopher, there\u2019s still time to get a special home internet price",
+      "5G internet with simple setup",
+      "Christopher, experience how T-Mobile does home internet"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "promo@gunbroker.com",
+    "count": 5,
+    "sample_subjects": [
+      "Tim Kennedy is taking 50% off SDR Virtual Training",
+      "It\u2019s a Super Summer Sweepstakes!",
+      "We\u2019re giving away a total of $10K this month"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "store_news@amazon.com",
+    "count": 5,
+    "sample_subjects": [
+      "Prime member: Your weekly recommendations",
+      "Prime member: Your weekly recommendations",
+      "Prime member: Your weekly recommendations"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "codic@mild2wildrafting.com",
+    "count": 5,
+    "sample_subjects": [
+      "The Wild West that put Colorado on the map",
+      "The river that's been through hell and back.",
+      "Grab a paddle and live a little!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "anna@ussandandgravel.com",
+    "count": 5,
+    "sample_subjects": [
+      "Join us in Eastland!",
+      "Join our team!",
+      "20% off 1\" Minus Road Base"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "zmail_at_mail_zillow_com_kcf2nzw5wc_db49bf0b@privaterelay.appleid.com",
+    "count": 5,
+    "sample_subjects": [
+      "No joke. 5 seriously cute listings <$150K.",
+      "5 sun-drenched homes under $450K",
+      "5 homes we\u2019re not-so-secretly admiring"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "britiany.fraire@communications.ttu.edu",
+    "count": 5,
+    "sample_subjects": [
+      "Texas Tech: Need spring break plans?",
+      "Happy 100th Birthday, Texas Tech! \ud83c\udf82",
+      "From Red Raider to Super Bowl LVII!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "customerservice@marketing.ffin.com",
+    "count": 4,
+    "sample_subjects": [
+      "Refinance and save on your auto loan today.",
+      "Stay Safe with First Shield: Available Now!",
+      "Try TurboTax\u00ae for taxes done right"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "info@edenteam.org",
+    "count": 4,
+    "sample_subjects": [
+      "What is love?",
+      "Grateful for Your Prayers: Join Us at The Eden Project",
+      "Day Three Prayer Guide For Your Friend"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "no-reply@email.reserveamerica.com",
+    "count": 4,
+    "sample_subjects": [
+      "First Day Hikes, Warm Getaways, Campfire Breakfasts, and More!",
+      "#OptOutside, Hot Springs, Thanksgiving Dinner Ideas, and More!",
+      "Autumn Camping, Halloween Activities, Chili Recipes, and More!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "offers@e-offers.dominos.com",
+    "count": 4,
+    "sample_subjects": [
+      "Psst! This FREE pizza still has your name on it \ud83c\udf55\ud83e\udd2b",
+      "In a pinch? FREE pizza to the rescue! \ud83d\udea8\ud83c\udf55",
+      "Friendly Reminder \ud83c\udf55\ud83d\udea8 FREE pizza awaits!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "ihgonerewards@points-mail.com",
+    "count": 4,
+    "sample_subjects": [
+      "\u2728 Hurry to get a mystery bonus points offer",
+      "Those points you just earned? Boost 'em \ud83d\ude80\u200b\u200b",
+      "Don\u2019t miss the chance to get a 100% bonus on points!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "support@goingmerry.com",
+    "count": 4,
+    "sample_subjects": [
+      "Unlock savings on your private student loans",
+      "Chris, you're invited",
+      "Parents of HS Seniors - February newsletter"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "reply_at_mail_zillow_com_kcf2nzw5wc_71046d31@privaterelay.appleid.com",
+    "count": 4,
+    "sample_subjects": [
+      "5 fireworks-worthy homes in historic cities",
+      "4 things buyers and sellers get wrong",
+      "Renting? Buying? Let us know."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "sales@bigstateconcrete.com",
+    "count": 4,
+    "sample_subjects": [
+      "Building Strong Foundations!",
+      "Merry Christmas!",
+      "Commercial Pour"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "email@unclejulios.com",
+    "count": 4,
+    "sample_subjects": [
+      "Indulge without the guilt",
+      "Introducing the December Fresh Margarita of the Month",
+      "Buy $50 Get $15!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "corporate@reddoorescape.com",
+    "count": 3,
+    "sample_subjects": [
+      "Honoring Our Troops This Memorial Day Weekend",
+      "We Are Bringing Our New Program Across The United States!",
+      "20% Off Valentine's Week At Red Door Escape Room!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "netflixtudum@netflix.com",
+    "count": 3,
+    "sample_subjects": [
+      "\u26a0\ufe0f Spoiler: 'Man on Fire' ending explained.",
+      "\u26a0\ufe0f Spoiler: 'The Night Agent' ending explained.",
+      "\u26a0\ufe0f Spoiler: 'War Machine' ending explained."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "donotreply@mktg.t-mobile.com",
+    "count": 3,
+    "sample_subjects": [
+      "Last chance: Apple Watch 11 up to $300 off",
+      "Find her the perfect gift",
+      "Thanks for making T-Life a top app of 2025"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "marketplace@facebookmail.com",
+    "count": 3,
+    "sample_subjects": [
+      "For you: Titleist TSR3 Driver",
+      "For you: 2022 Nissan Frontier Crew Cab...",
+      "For you: Ventus blue Tr shafts"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "fitdog@news.akc.org",
+    "count": 3,
+    "sample_subjects": [
+      "How do I complete the AKC FIT DOG Spring Scurry?",
+      "Get Active & Earn Medals \ud83c\udfc5\ud83d\udc15",
+      "The AKC FIT DOG Spring Scurry is BACK \ud83d\udc36\ud83c\udf37"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "support@planningcenter.com",
+    "count": 3,
+    "sample_subjects": [
+      "Coming April 21: A better check-in experience in Church Center",
+      "New for You in Planning Center April 2023",
+      "Upcoming change to your Check-Ins Stations"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "inreach@mail.garmin.com",
+    "count": 3,
+    "sample_subjects": [
+      "inReach Used for Snowmobiler Caught in Avalanche",
+      "The Domino Effect of One inReach SOS",
+      "inReach Prevents Search and Rescue Event"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "noreply@feedback.hilton.com",
+    "count": 3,
+    "sample_subjects": [
+      "Reminder \u2013 Please tell us about your stay",
+      "How was your stay?",
+      "Reminder \u2013 Please tell us about your stay"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "no-reply@m1.hpe-esp.hyatt.com",
+    "count": 3,
+    "sample_subjects": [
+      "Your Account Summary \u2013 Earn 500 Bonus Points at New Hotels & Resorts",
+      "Your Account Summary \u2013 Maximize Your Membership With Easy Ways to Earn",
+      "Checking In\u2014What\u2019s New, Just for You"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "elite@email.bestwesternrewards.com",
+    "count": 3,
+    "sample_subjects": [
+      "You\u2019ve Earned 500 Bonus Points!",
+      "You\u2019ve Earned 500 Bonus Points!",
+      "Chris, you're now a Best Western Rewards Platinum member!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "do_not_reply@tntware.com",
+    "count": 3,
+    "sample_subjects": [
+      "[TntConnect] TntWare in 2025",
+      "[TntConnect] TntWare in 2023",
+      "[TntConnect] TntWare Needs Your Help in 2022"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "team@teleprompterapps.com",
+    "count": 3,
+    "sample_subjects": [
+      "Last Chance: 50% Off Teleprompter Pro",
+      "Teleprompter Pro 85% Discount \ud83d\udc40",
+      "Today Only: 75% Off Teleprompter"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "providence_va@birdeye.com",
+    "count": 3,
+    "sample_subjects": [
+      "Reminder: We'd love to hear your feedback",
+      "How was your experience?",
+      "Patient experience survey"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "marketing@reddoorescape.com",
+    "count": 3,
+    "sample_subjects": [
+      "\ud83e\udd73 Consider Your Birthday Planned!",
+      "Introducing Red Door Unlocked Rewards",
+      "\ud83e\udd73 Consider Your Birthday Planned!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "admissions@sum.edu",
+    "count": 3,
+    "sample_subjects": [
+      "7 Days Left: Transform Your Leadership! Register for Fall 2024 Class with Dr. Scott Hagan",
+      "Transform Your Leadership! Join Our Fall 2024 class with Dr. Scott Hagan",
+      "Meet our Faculty: Dr. Sam Dobrokta"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "noreply@reserveamerica.com",
+    "count": 3,
+    "sample_subjects": [
+      "Tell Us About Your Trip & Win!",
+      "Tell Us About Your Trip & Win!",
+      "Tell Us About Your Trip & Win!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "gallery@blueandwhiteart.com",
+    "count": 3,
+    "sample_subjects": [
+      "THE ART OF PAINTING A WEDDING",
+      "THE ART OF PAINTING A STRAY CAT",
+      "The art of Painting Midterm Elections"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "eventnews@akc.org",
+    "count": 3,
+    "sample_subjects": [
+      "Upcoming Dog Events near you in April",
+      "Upcoming Dog Events near you in February",
+      "Upcoming Dog Events near you in January"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "tractorsupply@smg.com",
+    "count": 3,
+    "sample_subjects": [
+      "Tell us about your experience at Tractor Supply Co.",
+      "Tell us about your experience at Tractor Supply Co.",
+      "Tell us about your experience at Tractor Supply Co."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "marketing@akc.org",
+    "count": 3,
+    "sample_subjects": [
+      "AKC Pet Insurance offers pre-existing condition coverage",
+      "Have a dog-gone good new year with your pup",
+      "Help Us Help Dogs Nationwide"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "adrift@maverickcrm.com",
+    "count": 3,
+    "sample_subjects": [
+      "\ud83d\udc93 Last Chance to Save 20% with a SWEETHEART Deal \ud83d\udc93",
+      "\ud83d\udc93 Save 20% With a SWEETHEART Deal at Bowline Hotel or Inn at Discovery Coast",
+      "\ud83d\udc51 Last Chance for the Royal Treatment: $99/night \ud83d\udc51"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "noreply@glassdoor.com",
+    "count": 3,
+    "sample_subjects": [
+      "Update to Glassdoor\u2019s Terms & Privacy Policy",
+      "You look like a good fit for the job at Luminant. Apply now.",
+      "You look like a good fit for the job at Kairos Power. Apply now."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "invite-noreply@meetcircle.com",
+    "count": 3,
+    "sample_subjects": [
+      "Is Screen Time Disrupting Your Sleep?",
+      "Get Your Gamer Some Sunlight!",
+      "Hit Snooze on Devices"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "pastorskip@connectwithskip.com",
+    "count": 3,
+    "sample_subjects": [
+      "Don't judge",
+      "#LastChance",
+      "You're not too late"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "micah@blessedcommunities.org",
+    "count": 2,
+    "sample_subjects": [
+      "I Could Really Use Your Help",
+      "Here are your 3 next steps after the Event. Check out Dr. Warner\u2019s video to Blessed Communities here."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "druryhotels@e.druryhotels.com",
+    "count": 2,
+    "sample_subjects": [
+      "NOW OPEN in Destin Miramar Beach \ud83c\udf34",
+      "COMING SOON: New Destin Miramar Beach Hotel \ud83c\udf34"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "salesandmarketing@cofo.edu",
+    "count": 2,
+    "sample_subjects": [
+      "Upcoming Events at The Keeter Center",
+      "Join Us for INSPIRED Exhibit | Telling the Story of the Bible"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "applearcade@insideapple.apple.com",
+    "count": 2,
+    "sample_subjects": [
+      "You just got 3 free months of Apple Arcade",
+      "You just got 3 free months of Apple Arcade"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "updates@tablegroup.com",
+    "count": 2,
+    "sample_subjects": [
+      "25% Off Sale",
+      "72 Hour Sale Starts Now!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "marketing@benefits.inspirafinancial.com",
+    "count": 2,
+    "sample_subjects": [
+      "Don't forget to use your TexFlex FSA dollars",
+      "Hello again, from Inspira"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "customerexperience@midas.com",
+    "count": 2,
+    "sample_subjects": [
+      "Reminder: Share Your Feedback!",
+      "Tell Us About Your Midas Experience!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "charissa.swindoll@insight.org",
+    "count": 2,
+    "sample_subjects": [
+      "Chuck\u2019s Latest Living with Insight Video",
+      "Conversations That Shape Faith"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "myleviton@leviton.com",
+    "count": 2,
+    "sample_subjects": [
+      "Leave Faster. Live Easier.",
+      "Chris, Peace (of Mind) in 2025 \u2013 Safety First!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "noreply-qualtrics@baylor.edu",
+    "count": 2,
+    "sample_subjects": [
+      "Meridian State Park Visitor Survey Final Reminder",
+      "Meridian State Park Visitor Survey"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "marriott@express.medallia.com",
+    "count": 2,
+    "sample_subjects": [
+      "Reminder: Chris, tell us about your stay at Courtyard by Marriott Dallas Midlothian at Midlothian Conference Center",
+      "Reminder: CHRIS, tell us about your stay at SpringHill Suites Ardmore"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "store+1910538295@m.shopifyemail.com",
+    "count": 2,
+    "sample_subjects": [
+      "10% Off VHS Transfers For The Entire Month of March!",
+      "Shop Our New Products!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "micahandmichelle@47917009.mailchimpapp.com",
+    "count": 2,
+    "sample_subjects": [
+      "Webbs Update February 2026",
+      "Webbs Update November 2024"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "info@t.bootbarn.com",
+    "count": 2,
+    "sample_subjects": [
+      "New Updates to Our Privacy Policy and B Rewarded Terms",
+      "A Message From Boot Barn's Head of Stores"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "store+1910538295@g.shopifyemail.com",
+    "count": 2,
+    "sample_subjects": [
+      "10% OFF FILM DEVELOPMENT AND SCANNING... Again?",
+      "Legacy Photo Lab Newsletter"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hotwirefeedback@e.hotwire.com",
+    "count": 2,
+    "sample_subjects": [
+      "Tell us about your hotel",
+      "Tell us about your hotel"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "onlineparking@dfwairport.com",
+    "count": 2,
+    "sample_subjects": [
+      "Reminder: How was your DFW Airport Prebooked Parking experience? Tell us and earn a discount!",
+      "How was your DFW Airport Prebooked Parking experience? Tell us and earn a discount!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hyatt@express.medallia.com",
+    "count": 2,
+    "sample_subjects": [
+      "Your recent stay at Grand Hyatt Washington - reminder, a brief survey",
+      "Your recent stay at Grand Hyatt Washington - a brief survey"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "honors@h5.hilton.com",
+    "count": 2,
+    "sample_subjects": [
+      "Chris, look back at your year in stays.",
+      "Time to get away? Take the trip with this Free Night offer"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "roku@emails.roku.com",
+    "count": 2,
+    "sample_subjects": [
+      "We\u2019ve Updated our Privacy Policy",
+      "We've Updated our Privacy Policy"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "info@montanacanvas.com",
+    "count": 2,
+    "sample_subjects": [
+      "NEVER BEEN DONE BEFORE!  Cyber Monday Deal!",
+      "Contact Request Confirmation from montanacanvas.com"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "store+5406654554@g.shopifyemail.com",
+    "count": 2,
+    "sample_subjects": [
+      "A Small Thank You to Veterans",
+      "YAY!!!! 15% off"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "marketing@usequipmentrentals.com",
+    "count": 2,
+    "sample_subjects": [
+      "EXTENDED: 50% OFF SKID STEERS & EXCAVATORS",
+      "Explore Our Mobile Office and Storage Solutions!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "news@becky-nelson.com",
+    "count": 2,
+    "sample_subjects": [
+      "From your missionary, Becky Nelson",
+      "From your missionary, Becky Nelson"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "bathandbodyworks@express.sea1.medallia.com",
+    "count": 2,
+    "sample_subjects": [
+      "Reminder: Please share your feedback - 5 minutes",
+      "Please share your feedback - 5 minutes"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "feedback@insights.topgolf.com",
+    "count": 2,
+    "sample_subjects": [
+      "Reminder: Let us know how your food and beverages were!",
+      "CHRIS, let us know how your food and beverages were!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "noreply@runsignup.com",
+    "count": 2,
+    "sample_subjects": [
+      "The price is about to go up, be sure to register now!",
+      "The price is about to go up, be sure to register now!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "westgateresorts@express.medallia.com",
+    "count": 2,
+    "sample_subjects": [
+      "Reminder - Westgate Branson Woods Resort, 8 Minute Survey",
+      "Westgate Branson Woods Resort, 8 Minute Survey"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "support@lifecycle.onxmaps.com",
+    "count": 2,
+    "sample_subjects": [
+      "We Noticed You Cancelled A Membership.",
+      "Put Waypoints To Work"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "reminders@akcreunite.org",
+    "count": 2,
+    "sample_subjects": [
+      "Happy Birthday to PONGO NEAL from AKC Reunite!",
+      "Happy Birthday to LACY NEAL from AKC Reunite!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "no-reply@sg.sgt.agoda-email.com",
+    "count": 2,
+    "sample_subjects": [
+      "[Booking 584028506]\u00a0\ud83d\udcac\ud83d\udcb0\u00a0Save up to 18% by rating your stay",
+      "Would you recommend Westgate Branson Woods Resort to a friend?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "kiera@ussandandgravel.com",
+    "count": 2,
+    "sample_subjects": [
+      "Happy 4th of July",
+      "Huge Sale"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "noreply@sg.marketing.agoda-emails.com",
+    "count": 2,
+    "sample_subjects": [
+      "Enjoying your stay?",
+      "Enjoying your stay?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "twinpointspark@trwd.com",
+    "count": 2,
+    "sample_subjects": [
+      "Tickets are on sale now for your favorite beach!",
+      "Wishing you Happy Holidays from Twin Points Park"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "goodvibesto-space@quora.com",
+    "count": 2,
+    "sample_subjects": [
+      "A journalist asks Cristiano Ronaldo: \"Why does your mother still live with you? \"Why don't you build her a house?\" Cristiano Ronaldo replies : \"My ...",
+      "Robin Williams - In every movie he filmed he asked the production company to hire at least 10 homeless people. During his entire career, he helped ..."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "customerservice@welcome.ffin.com",
+    "count": 2,
+    "sample_subjects": [
+      "Information Security and Fraud - What to Know",
+      "First Financial Bank New Products and Updates"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "no-reply@strava.com",
+    "count": 2,
+    "sample_subjects": [
+      "Do you know keith moore, Don Whitten or Aaron Stone?",
+      "Do you know Chance Yankie or Gabriel Neal?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "info@escapetheroom.com",
+    "count": 2,
+    "sample_subjects": [
+      "Share an Experience Together This Year \u2764\ufe0f",
+      "Escape the Holiday crowds at Escape the Room!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hunting@missourihuntandwildlife.com",
+    "count": 2,
+    "sample_subjects": [
+      "Missouri Hunting Tech",
+      "[NOTICE] Hunting This Month"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hollywoodtalk-space@quora.com",
+    "count": 2,
+    "sample_subjects": [
+      "What has destroyed the career of Edward Norton as an actor?",
+      "Why does Adam Sandler want to see Rob Schneider behind bars?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "statefarm@mail.statefarm.com",
+    "count": 2,
+    "sample_subjects": [
+      "Are you saving enough for retirement, Michelle?",
+      "Are you saving enough for retirement, Christopher?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "aacinsider@americanairlinescenter.com",
+    "count": 2,
+    "sample_subjects": [
+      "Download the official American Airlines Center App!",
+      "Welcome to AAC Insider!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "service@email.kayak.com",
+    "count": 2,
+    "sample_subjects": [
+      "Price Alert: Branson, MO hotels are up $7",
+      "Alert: Branson, MO hotel prices down by 11%!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "weekly-wisdom@email.pray.com",
+    "count": 1,
+    "sample_subjects": [
+      "Let Him restore what feels broken."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hello@somatulsa.com",
+    "count": 1,
+    "sample_subjects": [
+      "BRONCHO at Brut + Pool Season Is On + Events"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "marriott@email-marriott.com",
+    "count": 1,
+    "sample_subjects": [
+      "Exclusive summer saving and experiences"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "do-not-reply@amazon.com",
+    "count": 1,
+    "sample_subjects": [
+      "Included with your Amazon order: Free 90 days of music"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "homedepotpro@mg.homedepot.com",
+    "count": 1,
+    "sample_subjects": [
+      "New: Delivery Preferences Built for How You Work"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "goplay@email.golfnow.com",
+    "count": 1,
+    "sample_subjects": [
+      "How was Canyon West Golf Club?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "bestbuy@email.bestbuy.com",
+    "count": 1,
+    "sample_subjects": [
+      "A $5 certificate just for you, Christopher. \ud83c\udf89"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "noreply@agoda.com",
+    "count": 1,
+    "sample_subjects": [
+      "We'd love to hear from you! \ud83e\udd29"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "pageupdates@facebookmail.com",
+    "count": 1,
+    "sample_subjects": [
+      "Texas Wildflower Report: \"I apologize for this...\""
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "no-reply@spotify.com",
+    "count": 1,
+    "sample_subjects": [
+      "Start exploring venues on Spotify"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "onedrive@infomail.microsoft.com",
+    "count": 1,
+    "sample_subjects": [
+      "Don\u2019t forget to back up your devices"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "email@inform.bentley.com",
+    "count": 1,
+    "sample_subjects": [
+      "Confirm your email preferences to keep hearing from Bentley Systems"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "joins@planetfitness.com",
+    "count": 1,
+    "sample_subjects": [
+      "Don\u2019t weight \u2013 Your guest pass is ready!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "marketing@news.akc.org",
+    "count": 1,
+    "sample_subjects": [
+      "Discover the science-backed puppy training app: Zigzag! \ud83d\udc3e"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "tractorsupply@tractorsupplyemail.smg.com",
+    "count": 1,
+    "sample_subjects": [
+      "Tell us about your experience at Tractor Supply Co."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hello@mail.stihlusa.com",
+    "count": 1,
+    "sample_subjects": [
+      "New! 2025 STIHL Catalog inside..."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hiltongardeninn.washingtondcu.s.capitol@nor1upgrades.com",
+    "count": 1,
+    "sample_subjects": [
+      "Chris Neal, Upgrade Your Stay at Hilton Garden Inn Washington DC/U.S. Capitol for your arrival on 2025-01-02"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "americanairlines@info.ms.aa.com",
+    "count": 1,
+    "sample_subjects": [
+      "Just landed: 2025 AAdvantage\u00ae program updates"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hft@em.harborfreight.com",
+    "count": 1,
+    "sample_subjects": [
+      "Get Everything on Your Off-Road Gift List for Less!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "noreply@mail.sg.getweave.com",
+    "count": 1,
+    "sample_subjects": [
+      "Happy Birthday!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "thefoundrygr@159881970.mailchimpapp.com",
+    "count": 1,
+    "sample_subjects": [
+      "Thanks and Giving"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "internet@ucs.net",
+    "count": 1,
+    "sample_subjects": [
+      "Your Feedback is Important!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "applefitnessplus@insideapple.apple.com",
+    "count": 1,
+    "sample_subjects": [
+      "Don\u2019t miss your free trial."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "petsmart@express.medallia.com",
+    "count": 1,
+    "sample_subjects": [
+      "Chris, help PetSmart Grow! Take a 1-Minute Survey and Make Our Tails Wag."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "support@ourpact.com",
+    "count": 1,
+    "sample_subjects": [
+      "OurPact has a New Feature!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "memories@facebookmail.com",
+    "count": 1,
+    "sample_subjects": [
+      "You have memories to look back on today."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "surveys@members.netflix.com",
+    "count": 1,
+    "sample_subjects": [
+      "Netflix Values Your Opinion"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "customer.feedback@t-mobile.com",
+    "count": 1,
+    "sample_subjects": [
+      "T-Mobile requests your feedback!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "news@bwoffers.bestwestern.com",
+    "count": 1,
+    "sample_subjects": [
+      "Start Enjoying 15% Off!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hello@email.pharmacy.amazon.com",
+    "count": 1,
+    "sample_subjects": [
+      "Have your medication delivered, just like everything else"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "rewards@infomail.bestwestern.com",
+    "count": 1,
+    "sample_subjects": [
+      "Welcome! Learn the Perks of Best Western Rewards"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "guest-relations@campusstore.ccsend.com",
+    "count": 1,
+    "sample_subjects": [
+      "Thank You for 20 Great Years!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "sonic@email.sonicdrivein.com",
+    "count": 1,
+    "sample_subjects": [
+      "What's better than queso? \ud83e\udd14\u200b"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "noreply@share.peets.com",
+    "count": 1,
+    "sample_subjects": [
+      "Don\u2019t forget your $10 gift!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "customer_support@email.eero.com",
+    "count": 1,
+    "sample_subjects": [
+      "Save up to 25% on eero 6+"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "survey@garmin.com",
+    "count": 1,
+    "sample_subjects": [
+      "Rate your Garmin Support Interaction"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "no-reply@referrals.t-mobile.com",
+    "count": 1,
+    "sample_subjects": [
+      "Share the love, earn rewards. It's that easy."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "marketing@hteao.com",
+    "count": 1,
+    "sample_subjects": [
+      "Your reward is about to expire!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "marketing@raitzfamilyfarms.com",
+    "count": 1,
+    "sample_subjects": [
+      "Hay! We have some news!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "casey@ussandandgravel.com",
+    "count": 1,
+    "sample_subjects": [
+      "Just landed: new arrivals 10% Discount !"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "maria@ussandandgravel.com",
+    "count": 1,
+    "sample_subjects": [
+      "Don't Miss Out on Our Buy One Get One FREE!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "garmin@email.garmin.com",
+    "count": 1,
+    "sample_subjects": [
+      "New Badge Challenges"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "hello@em1.griefshare.org",
+    "count": 1,
+    "sample_subjects": [
+      "Your GriefShare Upgrade Discount Ends This Month!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "akcshop@news.akc.org",
+    "count": 1,
+    "sample_subjects": [
+      "It\u2019s here: our Havanese holiday gift guide"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "akcmarketplace@news.akc.org",
+    "count": 1,
+    "sample_subjects": [
+      "These Pups are Feelin' Fall!!! \ud83c\udf1e\ud83d\udc15"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "vfe-campaign-response@amazon.com",
+    "count": 1,
+    "sample_subjects": [
+      "Caflower USB Rocker Switch"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "ux.growth@covenanteyes.com",
+    "count": 1,
+    "sample_subjects": [
+      "A penny for your thoughts, Chris?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "bwc-space@quora.com",
+    "count": 1,
+    "sample_subjects": [
+      "Poor  Estefan\u00eda Henao on TikTok  couldn't afford a shirt that fits"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "info@fwphotolab.com",
+    "count": 1,
+    "sample_subjects": [
+      "It's been a while..."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "strava@delighted.com",
+    "count": 1,
+    "sample_subjects": [
+      "How likely are you to recommend Strava to a friend?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "survey@qp-mail.com",
+    "count": 1,
+    "sample_subjects": [
+      "First Financial Bank Survey Invitation"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "resources@covenanteyes.com",
+    "count": 1,
+    "sample_subjects": [
+      "Did you hear?! Duck Dynasty was on The Covenant Eyes Podcast!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "theworldhistoryofwar-space@quora.com",
+    "count": 1,
+    "sample_subjects": [
+      "Why were Korean soldiers so feared in the Vietnam War?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "events@mti.org",
+    "count": 1,
+    "sample_subjects": [
+      "MTI Foundations in Debriefing Information!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "ministryevents@insight.org",
+    "count": 1,
+    "sample_subjects": [
+      "An Invitation to Alaska"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "curiosity-noreply@quora.com",
+    "count": 1,
+    "sample_subjects": [
+      "More related to \"Will a 30 calorie cracker taken with morning medications break my fast while practici...?\""
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "jokesfunnystories-space@quora.com",
+    "count": 1,
+    "sample_subjects": [
+      "A blonde was speeding in a 35-mile-per-hour zone when a local police officer pulled her over and walked up to the car."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "freedommortgage.com@qualtrics-survey.com",
+    "count": 1,
+    "sample_subjects": [
+      "Welcome! How is your experience so far?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "freedommortgage@qualtrics-survey.com",
+    "count": 1,
+    "sample_subjects": [
+      "Welcome! How is your experience so far?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "enews@akc.org",
+    "count": 1,
+    "sample_subjects": [
+      "2022 Incredible Dog Challenge National Champions are Crowned"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "thatssointeresting-space@quora.com",
+    "count": 1,
+    "sample_subjects": [
+      "Actor, director, producer and musician Keanu Reeves (Keanu Charles Reeves) missed the first 20 minutes of a party for him held at a New Yoek club i..."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "movieland-space@quora.com",
+    "count": 1,
+    "sample_subjects": [
+      "Well, this is interesting... - What did Henry Hill think about Ray Liotta\u2019s performance in the Goodfellas movie?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "sales@team.nxlink.com",
+    "count": 1,
+    "sample_subjects": [
+      "\ud83d\udcb5 More Ways to Save with Nextlink!\u00a0\ud83d\udcb5"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "humanity-space@quora.com",
+    "count": 1,
+    "sample_subjects": [
+      "What is Charlie Sheen like in person?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "akcgooddoghelpline@akc.org",
+    "count": 1,
+    "sample_subjects": [
+      "Barking, Jumping and Chewing... Do these sound familiar?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "email@e.academy.com",
+    "count": 1,
+    "sample_subjects": [
+      "Cyber Week savings just for you!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "chase@email.chase.com",
+    "count": 1,
+    "sample_subjects": [
+      "Christopher, shop with confidence this holiday season \u2014 and all year long"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "oscar@oscartrimboli.com",
+    "count": 1,
+    "sample_subjects": [
+      "would you like fewer meetings and the ones you have shorter?\u200b"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "cgc@akc.org",
+    "count": 1,
+    "sample_subjects": [
+      "Participate in the Second Annual AKC FIT DOG Turkey Trot"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "insider@griefshare.org",
+    "count": 1,
+    "sample_subjects": [
+      "MyGriefShare+: More videos. Expanded topics. Extra support."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "shannon@ussandandgravel.com",
+    "count": 1,
+    "sample_subjects": [
+      "Come sit by your new firepit!"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "services@nordstrom.com",
+    "count": 1,
+    "sample_subjects": [
+      "Feedback on your Nordstrom Rack experience"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "tags@akcreunite.org",
+    "count": 1,
+    "sample_subjects": [
+      "Upgrade Lacy neal's collar tag now"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "english-personalized-digest@quora.com",
+    "count": 1,
+    "sample_subjects": [
+      "Tesla owners - after you got used to your new Tesla, was it worth it? Would you buy a...?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "info@rackroom-email.com",
+    "count": 1,
+    "sample_subjects": [
+      "Top trending high-top sneakers"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "appletv@insideapple.apple.com",
+    "count": 1,
+    "sample_subjects": [
+      "Start your free 3 months of Apple TV+."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "support@planningcenteronline.com",
+    "count": 1,
+    "sample_subjects": [
+      "July 2021 Product Update"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "carmax@email-carmax.com",
+    "count": 1,
+    "sample_subjects": [
+      "Your opinion matters, Christopher"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "bestbuycard@info5.accountonline.com",
+    "count": 1,
+    "sample_subjects": [
+      "Happy anniversary, Christopher. Celebrate with an exclusive offer."
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "info@churchinitiative.org",
+    "count": 1,
+    "sample_subjects": [
+      "Start an online group like a pro! Attend \u201cLeaderZone Live\u201d on Aug 27"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "tony@tonyevans.org",
+    "count": 1,
+    "sample_subjects": [
+      "Thursdays with Tony - Jesus, God With Us \ud83d\ude4c"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "newsletter@e.olivetree.com",
+    "count": 1,
+    "sample_subjects": [
+      "What is Advent?"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "email@e.sherwin-williams.com",
+    "count": 1,
+    "sample_subjects": [
+      "Don\u2019t miss out\u2026 this offer ends November 30"
+    ],
+    "category": "JUNK"
+  },
+  {
+    "email": "barnesandnoble@mail.barnesandnoble.com",
+    "count": 1,
+    "sample_subjects": [
+      "30% Off Books to Celebrate Easter"
+    ],
+    "category": "JUNK"
+  }
+]
